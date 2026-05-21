@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://col5qn4rb5y77"]
+
+[ext_resource type="Script" uid="uid://ckje0hm8wn13t" path="res://scripts/replay.gd" id="1_wo15m"]
+
+[node name="levelFailed" type="Node2D" unique_id=780863400]
+
+[node name="Label" type="Label" parent="." unique_id=1794482779]
+offset_left = 448.0
+offset_top = 240.0
+offset_right = 863.0
+offset_bottom = 309.0
+theme_override_font_sizes/font_size = 50
+text = "Game Over!"
+
+[node name="Replay" type="Button" parent="." unique_id=2026757200]
+offset_left = 496.0
+offset_top = 328.0
+offset_right = 688.0
+offset_bottom = 360.0
+text = "Return to Menu"
+script = ExtResource("1_wo15m")
+
+[connection signal="pressed" from="Replay" to="Replay" method="_on_pressed"]

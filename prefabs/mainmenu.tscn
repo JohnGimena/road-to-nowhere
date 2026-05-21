@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://bplwx51nanq3o"]
 
 [ext_resource type="Script" uid="uid://cbgx1gxj1rylv" path="res://scripts/menu.gd" id="1_cmhrf"]
-[ext_resource type="Script" uid="uid://bxr5mmexrcqbb" path="res://scripts/rotate.gd" id="2_d2nv2"]
 
 [node name="Main" type="Node2D" unique_id=1185706032]
 
@@ -14,12 +13,11 @@ text = "Play"
 script = ExtResource("1_cmhrf")
 
 [node name="Label" type="Label" parent="." unique_id=1537096865]
-offset_left = 304.0
+offset_left = 368.0
 offset_top = 208.0
-offset_right = 837.0
+offset_right = 901.0
 offset_bottom = 277.0
 theme_override_font_sizes/font_size = 50
-text = "Food Truck Road Rage"
-script = ExtResource("2_d2nv2")
+text = "Road to Nowhere"
 
 [connection signal="pressed" from="playButton" to="playButton" method="_on_pressed"]
