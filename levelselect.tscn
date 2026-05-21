@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://bif0kdc7fi8s0"]
+
+[ext_resource type="Script" uid="uid://cko0yrrs77mdp" path="res://scripts/level_1.gd" id="1_pfsfy"]
+[ext_resource type="Script" uid="uid://kohcbcailpyr" path="res://return_menu.gd" id="2_68dig"]
+[ext_resource type="Script" uid="uid://x8rka4576oog" path="res://scripts/level_2.gd" id="2_eo15b"]
+[ext_resource type="Script" uid="uid://sv0ak2ntkj5q" path="res://scripts/level_3.gd" id="3_aa143"]
+[ext_resource type="Script" uid="uid://dt5w8pjhmaurn" path="res://scripts/level_4.gd" id="4_naiid"]
+[ext_resource type="Script" uid="uid://chw8t1foo853o" path="res://scripts/level_5.gd" id="5_68dig"]
+
+[node name="levelselect" type="Node2D" unique_id=815594894]
+
+[node name="Level1" type="Button" parent="." unique_id=643692820]
+offset_top = 64.0
+offset_right = 192.0
+offset_bottom = 128.0
+text = "Level 1"
+script = ExtResource("1_pfsfy")
+metadata/_edit_use_anchors_ = true
+
+[node name="returnMenu" type="Button" parent="." unique_id=2101878945]
+offset_right = 144.0
+offset_bottom = 40.0
+text = "Return to Menu
+"
+script = ExtResource("2_68dig")
+
+[node name="Level2" type="Button" parent="." unique_id=2037404073]
+offset_left = 240.0
+offset_top = 64.0
+offset_right = 432.0
+offset_bottom = 128.0
+text = "Level 2"
+script = ExtResource("2_eo15b")
+metadata/_edit_use_anchors_ = true
+
+[node name="Level3" type="Button" parent="." unique_id=1545518726]
+offset_left = 480.0
+offset_top = 64.0
+offset_right = 672.0
+offset_bottom = 128.0
+text = "Level 3"
+script = ExtResource("3_aa143")
+metadata/_edit_use_anchors_ = true
+
+[node name="Level4" type="Button" parent="." unique_id=18147211]
+offset_left = 720.0
+offset_top = 64.0
+offset_right = 912.0
+offset_bottom = 128.0
+text = "Level 4"
+script = ExtResource("4_naiid")
+metadata/_edit_use_anchors_ = true
+
+[node name="Level5" type="Button" parent="." unique_id=1558190234]
+offset_left = 960.0
+offset_top = 64.0
+offset_right = 1152.0
+offset_bottom = 128.0
+text = "Level 5"
+script = ExtResource("5_68dig")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Level1" to="Level1" method="_on_pressed"]
+[connection signal="pressed" from="returnMenu" to="returnMenu" method="_on_pressed"]
+[connection signal="pressed" from="Level2" to="Level2" method="_on_pressed"]
+[connection signal="pressed" from="Level3" to="Level3" method="_on_pressed"]
+[connection signal="pressed" from="Level4" to="Level4" method="_on_pressed"]
+[connection signal="pressed" from="Level5" to="Level5" method="_on_pressed"]

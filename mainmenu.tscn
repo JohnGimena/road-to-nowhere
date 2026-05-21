@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bplwx51nanq3o"]
+
+[ext_resource type="Script" uid="uid://cbgx1gxj1rylv" path="res://scripts/menu.gd" id="1_cmhrf"]
+
+[node name="Main" type="Node2D" unique_id=1185706032]
+
+[node name="playButton" type="Button" parent="." unique_id=1841528403]
+offset_left = 448.0
+offset_top = 464.0
+offset_right = 704.0
+offset_bottom = 512.0
+text = "Play"
+script = ExtResource("1_cmhrf")
+
+[connection signal="pressed" from="playButton" to="playButton" method="_on_pressed"]

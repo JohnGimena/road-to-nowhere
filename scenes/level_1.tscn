@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dxc6b8dqbsjyx"]
+
+[ext_resource type="PackedScene" uid="uid://b58b7qm6hj1d1" path="res://platform.tscn" id="1_bswci"]
+[ext_resource type="PackedScene" uid="uid://cb0encbwdvg8o" path="res://player.tscn" id="2_rus8k"]
+
+[node name="level1" type="Node2D" unique_id=1842866143]
+
+[node name="platform" parent="." unique_id=1816250513 instance=ExtResource("1_bswci")]
+position = Vector2(80, 800)
+
+[node name="platform2" parent="." unique_id=869820416 instance=ExtResource("1_bswci")]
+position = Vector2(304, 800)
+
+[node name="platform3" parent="." unique_id=1117526385 instance=ExtResource("1_bswci")]
+position = Vector2(520, 800)
+
+[node name="platform4" parent="." unique_id=150048036 instance=ExtResource("1_bswci")]
+position = Vector2(736, 800)
+
+[node name="platform5" parent="." unique_id=20029264 instance=ExtResource("1_bswci")]
+position = Vector2(952, 800)
+
+[node name="Player" parent="." unique_id=595369956 instance=ExtResource("2_rus8k")]
+position = Vector2(488, 704)

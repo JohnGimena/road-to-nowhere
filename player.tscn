@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cb0encbwdvg8o"]
+
+[ext_resource type="Script" uid="uid://ddjrupqhhpxmp" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://divuaap2jtdd6" path="res://icon.svg" id="2_i3pqv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hqtel"]
+size = Vector2(48, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sweqy"]
+size = Vector2(64, 64)
+
+[node name="Player" type="CharacterBody2D" unique_id=595369956]
+script = ExtResource("1_onrkg")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2073948414]
+shape = SubResource("RectangleShape2D_hqtel")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=894824018]
+
+[node name="CollisionBox" type="CollisionShape2D" parent="Hitbox" unique_id=619725076]
+shape = SubResource("RectangleShape2D_sweqy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=324909716]
+position = Vector2(9.536743e-07, 9.536743e-07)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_i3pqv")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1806856737]
