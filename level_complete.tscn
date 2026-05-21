@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c3362iks3byg3"]
+
+[ext_resource type="Script" uid="uid://ckje0hm8wn13t" path="res://scripts/replay.gd" id="1_jia4s"]
+[ext_resource type="Script" uid="uid://c73nxtg0bvfo6" path="res://scripts/button_2.gd" id="1_sxtul"]
+
+[node name="levelComplete" type="Node2D" unique_id=780863400]
+
+[node name="Label" type="Label" parent="." unique_id=1794482779]
+offset_left = 368.0
+offset_top = 240.0
+offset_right = 783.0
+offset_bottom = 309.0
+theme_override_font_sizes/font_size = 50
+text = "Level Completed!"
+
+[node name="Replay" type="Button" parent="." unique_id=2026757200]
+offset_left = 368.0
+offset_top = 328.0
+offset_right = 560.0
+offset_bottom = 360.0
+text = "Return to Menu"
+script = ExtResource("1_jia4s")
+
+[node name="levelSelect" type="Button" parent="." unique_id=1552994915]
+offset_left = 584.0
+offset_top = 328.0
+offset_right = 776.0
+offset_bottom = 360.0
+text = "Return to Level Select"
+script = ExtResource("1_sxtul")
+
+[connection signal="pressed" from="Replay" to="Replay" method="_on_pressed"]
+[connection signal="pressed" from="levelSelect" to="levelSelect" method="_on_pressed"]

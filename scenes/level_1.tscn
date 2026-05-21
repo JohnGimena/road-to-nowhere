@@ -2,23 +2,48 @@
 
 [ext_resource type="PackedScene" uid="uid://b58b7qm6hj1d1" path="res://platform.tscn" id="1_bswci"]
 [ext_resource type="PackedScene" uid="uid://cb0encbwdvg8o" path="res://player.tscn" id="2_rus8k"]
+[ext_resource type="PackedScene" uid="uid://dvbmqsmkvxvhb" path="res://portal.tscn" id="3_rus8k"]
 
 [node name="level1" type="Node2D" unique_id=1842866143]
 
 [node name="platform" parent="." unique_id=1816250513 instance=ExtResource("1_bswci")]
-position = Vector2(80, 800)
+position = Vector2(512, 592)
 
 [node name="platform2" parent="." unique_id=869820416 instance=ExtResource("1_bswci")]
-position = Vector2(304, 800)
+position = Vector2(288, 800)
 
 [node name="platform3" parent="." unique_id=1117526385 instance=ExtResource("1_bswci")]
-position = Vector2(520, 800)
+position = Vector2(512, 800)
 
 [node name="platform4" parent="." unique_id=150048036 instance=ExtResource("1_bswci")]
-position = Vector2(736, 800)
+position = Vector2(288, 592)
 
 [node name="platform5" parent="." unique_id=20029264 instance=ExtResource("1_bswci")]
-position = Vector2(952, 800)
+position = Vector2(736, 800)
+
+[node name="platform6" parent="." unique_id=2093930839 instance=ExtResource("1_bswci")]
+position = Vector2(736, 592)
+
+[node name="platform7" parent="." unique_id=1623376830 instance=ExtResource("1_bswci")]
+position = Vector2(1184, 592)
+
+[node name="platform8" parent="." unique_id=1058344155 instance=ExtResource("1_bswci")]
+position = Vector2(960, 592)
+
+[node name="platform9" parent="." unique_id=1337607836 instance=ExtResource("1_bswci")]
+position = Vector2(1408, 592)
+
+[node name="platform10" parent="." unique_id=236771858 instance=ExtResource("1_bswci")]
+position = Vector2(1184, 800)
+
+[node name="platform11" parent="." unique_id=52087845 instance=ExtResource("1_bswci")]
+position = Vector2(960, 800)
+
+[node name="platform12" parent="." unique_id=1950406174 instance=ExtResource("1_bswci")]
+position = Vector2(1408, 800)
 
 [node name="Player" parent="." unique_id=595369956 instance=ExtResource("2_rus8k")]
-position = Vector2(488, 704)
+position = Vector2(488, 688)
+
+[node name="Portal" parent="." unique_id=1261484081 instance=ExtResource("3_rus8k")]
+position = Vector2(1544, 704)
