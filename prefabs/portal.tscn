@@ -1,29 +1,18 @@
-[gd_scene format=3 uid="uid://dvbmqsmkvxvhb"]
+[gd_scene format=3 uid="uid://cgd83cuxay0ih"]
 
 [ext_resource type="Texture2D" uid="uid://divuaap2jtdd6" path="res://icon.svg" id="1_0r486"]
-[ext_resource type="Script" uid="uid://caa7pkiw4evok" path="res://scripts/portal.gd" id="1_ef3v5"]
+[ext_resource type="Script" uid="uid://dpt381k21kmhl" path="res://scripts/tunnel.gd" id="1_y2eew"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ef3v5"]
-size = Vector2(45, 144)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gbxor"]
+size = Vector2(32, 208)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_grrij"]
-radius = 8.0
+[node name="portal" type="Area2D" unique_id=1762740841]
+script = ExtResource("1_y2eew")
 
-[node name="Portal" type="StaticBody2D" unique_id=1261484081]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1110613615]
+shape = SubResource("RectangleShape2D_gbxor")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=18837655]
-script = ExtResource("1_ef3v5")
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=282699435]
-position = Vector2(-16, 0)
-shape = SubResource("RectangleShape2D_ef3v5")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2009025578]
-shape = SubResource("CircleShape2D_grrij")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=280574334]
-position = Vector2(-16, 0)
-scale = Vector2(0.12499999, 1)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1175887588]
+position = Vector2(0, -3.8146973e-06)
+scale = Vector2(0.24999999, 1.625)
 texture = ExtResource("1_0r486")
-
-[connection signal="area_entered" from="Area2D" to="Area2D" method="_on_area_entered"]

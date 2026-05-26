@@ -1,12 +1,10 @@
 extends CharacterBody2D
+class_name Player
 
 signal moved
-var food = 1000
-const SPEED = 900.0
+var food = 500
+var SPEED = 900.0
 const JUMP_VELOCITY = -400.0
-
-
-var num_bullets = 3
 
 func _physics_process(delta: float) -> void:
 	velocity.x = SPEED
@@ -21,7 +19,16 @@ func _physics_process(delta: float) -> void:
 func _on_timer_timeout() -> void:
 	food -= 1
 	moved.emit(food)
-	print(food)
 
 	if food <= 0:
 		get_tree().change_scene_to_file("res://prefabs/level_failed.tscn")
+
+func _on_hitbox_area_entered(area: Area2D) -> void:
+	if area is Slow:
+		print("slow")
+		SPEED = 200
+
+func _on_hitbox_area_exited(area: Area2D) -> void:
+	if area is Slow:
+		print("fast")
+		SPEED = 900

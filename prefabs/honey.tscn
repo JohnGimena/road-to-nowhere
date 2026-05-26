@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://1p0eg1qbh7ja"]
+
+[ext_resource type="Texture2D" uid="uid://divuaap2jtdd6" path="res://icon.svg" id="1_8k3l7"]
+[ext_resource type="Script" uid="uid://ck2eac8aj8cgp" path="res://scripts/honey.gd" id="1_pxrw0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pxrw0"]
+size = Vector2(160, 96)
+
+[node name="honey" type="Area2D" unique_id=1731139450]
+script = ExtResource("1_pxrw0")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1235187921]
+shape = SubResource("RectangleShape2D_pxrw0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1014703471]
+scale = Vector2(1.125, 0.625)
+texture = ExtResource("1_8k3l7")

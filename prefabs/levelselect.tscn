@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bif0kdc7fi8s0"]
 
+[ext_resource type="Script" uid="uid://belipoxx4l58" path="res://scripts/levelselect.gd" id="1_0biws"]
 [ext_resource type="Script" uid="uid://cko0yrrs77mdp" path="res://scripts/level_1.gd" id="1_ijtx8"]
 [ext_resource type="Script" uid="uid://kohcbcailpyr" path="res://scripts/return_menu.gd" id="2_0biws"]
 [ext_resource type="Script" uid="uid://x8rka4576oog" path="res://scripts/level_2.gd" id="3_d4k1v"]
@@ -8,6 +9,7 @@
 [ext_resource type="Script" uid="uid://chw8t1foo853o" path="res://scripts/level_5.gd" id="6_xmps8"]
 
 [node name="levelselect" type="Node2D" unique_id=815594894]
+script = ExtResource("1_0biws")
 
 [node name="Level1" type="Button" parent="." unique_id=643692820]
 offset_top = 64.0
@@ -29,6 +31,7 @@ offset_left = 240.0
 offset_top = 64.0
 offset_right = 432.0
 offset_bottom = 128.0
+disabled = true
 text = "Level 2"
 script = ExtResource("3_d4k1v")
 metadata/_edit_use_anchors_ = true

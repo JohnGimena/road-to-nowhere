@@ -58,4 +58,6 @@ text = "Food:"
 script = ExtResource("3_i3pqv")
 
 [connection signal="moved" from="." to="FuelUI/Control/Fuel" method="_on_player_moved"]
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="area_exited" from="Hitbox" to="." method="_on_hitbox_area_exited"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
