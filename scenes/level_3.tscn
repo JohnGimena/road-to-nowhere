@@ -1,3 +1,540 @@
 [gd_scene format=3 uid="uid://cpnalureh5fld"]
 
-[node name="level1" type="Node2D" unique_id=1842866143]
+[ext_resource type="PackedScene" uid="uid://jdklck34mmc1" path="res://prefabs/player_2.tscn" id="1_70nk6"]
+[ext_resource type="Script" uid="uid://bmqi2wxbk8hlj" path="res://scripts/3rdLevel.gd" id="1_ah8om"]
+[ext_resource type="PackedScene" uid="uid://b58b7qm6hj1d1" path="res://prefabs/platform.tscn" id="2_uwxec"]
+[ext_resource type="PackedScene" uid="uid://1p0eg1qbh7ja" path="res://prefabs/honey.tscn" id="3_1pn4d"]
+[ext_resource type="PackedScene" uid="uid://cgd83cuxay0ih" path="res://prefabs/portal.tscn" id="3_ah8om"]
+[ext_resource type="Texture2D" uid="uid://gogu5y3fvx7b" path="res://prefabs/images.jpg" id="6_p6vls"]
+
+[node name="level3" type="Node2D" unique_id=1842866143]
+rotation = -1.5707964
+script = ExtResource("1_ah8om")
+
+[node name="Images" type="Sprite2D" parent="." unique_id=554048143]
+position = Vector2(967.99994, 504.00006)
+rotation = 1.5707964
+scale = Vector2(38.528065, 38.528065)
+texture = ExtResource("6_p6vls")
+metadata/_edit_lock_ = true
+
+[node name="platform" parent="." unique_id=1816250513 instance=ExtResource("2_uwxec")]
+position = Vector2(4856, 320)
+metadata/_edit_group_ = true
+
+[node name="platform2" parent="." unique_id=417093719 instance=ExtResource("2_uwxec")]
+position = Vector2(4632, 704)
+metadata/_edit_group_ = true
+
+[node name="platform3" parent="." unique_id=164694045 instance=ExtResource("2_uwxec")]
+position = Vector2(4856, 704)
+metadata/_edit_group_ = true
+
+[node name="platform4" parent="." unique_id=1454492188 instance=ExtResource("2_uwxec")]
+position = Vector2(4632, 320)
+metadata/_edit_group_ = true
+
+[node name="platform5" parent="." unique_id=1136273706 instance=ExtResource("2_uwxec")]
+position = Vector2(5080, 704)
+metadata/_edit_group_ = true
+
+[node name="platform6" parent="." unique_id=847406968 instance=ExtResource("2_uwxec")]
+position = Vector2(5080, 320)
+metadata/_edit_group_ = true
+
+[node name="platform7" parent="." unique_id=160507924 instance=ExtResource("2_uwxec")]
+position = Vector2(5528, 320)
+metadata/_edit_group_ = true
+
+[node name="platform8" parent="." unique_id=1064794400 instance=ExtResource("2_uwxec")]
+position = Vector2(5304, 320)
+metadata/_edit_group_ = true
+
+[node name="platform9" parent="." unique_id=1199732982 instance=ExtResource("2_uwxec")]
+position = Vector2(5752, 320)
+metadata/_edit_group_ = true
+
+[node name="platform10" parent="." unique_id=1027148407 instance=ExtResource("2_uwxec")]
+position = Vector2(5528, 704)
+metadata/_edit_group_ = true
+
+[node name="platform11" parent="." unique_id=1187909529 instance=ExtResource("2_uwxec")]
+position = Vector2(5304, 704)
+metadata/_edit_group_ = true
+
+[node name="platform12" parent="." unique_id=403525859 instance=ExtResource("2_uwxec")]
+position = Vector2(5752, 704)
+metadata/_edit_group_ = true
+
+[node name="platform13" parent="." unique_id=848381770 instance=ExtResource("2_uwxec")]
+position = Vector2(3512, 320)
+metadata/_edit_group_ = true
+
+[node name="platform14" parent="." unique_id=236648138 instance=ExtResource("2_uwxec")]
+position = Vector2(3288, 704)
+metadata/_edit_group_ = true
+
+[node name="platform15" parent="." unique_id=49291221 instance=ExtResource("2_uwxec")]
+position = Vector2(3512, 704)
+metadata/_edit_group_ = true
+
+[node name="platform16" parent="." unique_id=1138607105 instance=ExtResource("2_uwxec")]
+position = Vector2(3288, 320)
+metadata/_edit_group_ = true
+
+[node name="platform17" parent="." unique_id=1217718494 instance=ExtResource("2_uwxec")]
+position = Vector2(3736, 704)
+metadata/_edit_group_ = true
+
+[node name="platform18" parent="." unique_id=1732831673 instance=ExtResource("2_uwxec")]
+position = Vector2(3736, 320)
+metadata/_edit_group_ = true
+
+[node name="platform19" parent="." unique_id=2025862839 instance=ExtResource("2_uwxec")]
+position = Vector2(4184, 320)
+metadata/_edit_group_ = true
+
+[node name="platform20" parent="." unique_id=2105445306 instance=ExtResource("2_uwxec")]
+position = Vector2(3960, 320)
+metadata/_edit_group_ = true
+
+[node name="platform21" parent="." unique_id=760721303 instance=ExtResource("2_uwxec")]
+position = Vector2(4408, 320)
+metadata/_edit_group_ = true
+
+[node name="platform22" parent="." unique_id=1907826085 instance=ExtResource("2_uwxec")]
+position = Vector2(4184, 704)
+metadata/_edit_group_ = true
+
+[node name="platform23" parent="." unique_id=1997999339 instance=ExtResource("2_uwxec")]
+position = Vector2(3960, 704)
+metadata/_edit_group_ = true
+
+[node name="platform24" parent="." unique_id=1006662355 instance=ExtResource("2_uwxec")]
+position = Vector2(4408, 704)
+metadata/_edit_group_ = true
+
+[node name="platform25" parent="." unique_id=593300647 instance=ExtResource("2_uwxec")]
+position = Vector2(2168, 320)
+metadata/_edit_group_ = true
+
+[node name="platform26" parent="." unique_id=1814301866 instance=ExtResource("2_uwxec")]
+position = Vector2(1944, 704)
+metadata/_edit_group_ = true
+
+[node name="platform27" parent="." unique_id=564858733 instance=ExtResource("2_uwxec")]
+position = Vector2(2168, 704)
+metadata/_edit_group_ = true
+
+[node name="platform28" parent="." unique_id=2036798683 instance=ExtResource("2_uwxec")]
+position = Vector2(1944, 320)
+metadata/_edit_group_ = true
+
+[node name="platform29" parent="." unique_id=860689097 instance=ExtResource("2_uwxec")]
+position = Vector2(2392, 704)
+metadata/_edit_group_ = true
+
+[node name="platform30" parent="." unique_id=1762771863 instance=ExtResource("2_uwxec")]
+position = Vector2(2392, 320)
+metadata/_edit_group_ = true
+
+[node name="platform31" parent="." unique_id=1954431311 instance=ExtResource("2_uwxec")]
+position = Vector2(2840, 320)
+metadata/_edit_group_ = true
+
+[node name="platform32" parent="." unique_id=885873974 instance=ExtResource("2_uwxec")]
+position = Vector2(2616, 320)
+metadata/_edit_group_ = true
+
+[node name="platform33" parent="." unique_id=1688474702 instance=ExtResource("2_uwxec")]
+position = Vector2(3064, 320)
+metadata/_edit_group_ = true
+
+[node name="platform34" parent="." unique_id=2102896530 instance=ExtResource("2_uwxec")]
+position = Vector2(2840, 704)
+metadata/_edit_group_ = true
+
+[node name="platform35" parent="." unique_id=1880110314 instance=ExtResource("2_uwxec")]
+position = Vector2(2616, 704)
+metadata/_edit_group_ = true
+
+[node name="platform36" parent="." unique_id=1546265774 instance=ExtResource("2_uwxec")]
+position = Vector2(3064, 704)
+metadata/_edit_group_ = true
+
+[node name="platform37" parent="." unique_id=347752127 instance=ExtResource("2_uwxec")]
+position = Vector2(824, 320)
+metadata/_edit_group_ = true
+
+[node name="platform38" parent="." unique_id=712772588 instance=ExtResource("2_uwxec")]
+position = Vector2(600, 704)
+metadata/_edit_group_ = true
+
+[node name="platform39" parent="." unique_id=1888235943 instance=ExtResource("2_uwxec")]
+position = Vector2(824, 704)
+metadata/_edit_group_ = true
+
+[node name="platform40" parent="." unique_id=258356876 instance=ExtResource("2_uwxec")]
+position = Vector2(600, 320)
+metadata/_edit_group_ = true
+
+[node name="platform41" parent="." unique_id=787847062 instance=ExtResource("2_uwxec")]
+position = Vector2(1048, 704)
+metadata/_edit_group_ = true
+
+[node name="platform42" parent="." unique_id=1127353331 instance=ExtResource("2_uwxec")]
+position = Vector2(1048, 320)
+metadata/_edit_group_ = true
+
+[node name="platform43" parent="." unique_id=964366426 instance=ExtResource("2_uwxec")]
+position = Vector2(1496, 320)
+metadata/_edit_group_ = true
+
+[node name="platform44" parent="." unique_id=844475029 instance=ExtResource("2_uwxec")]
+position = Vector2(1272, 320)
+metadata/_edit_group_ = true
+
+[node name="platform45" parent="." unique_id=189371794 instance=ExtResource("2_uwxec")]
+position = Vector2(1720, 320)
+metadata/_edit_group_ = true
+
+[node name="platform46" parent="." unique_id=1458753739 instance=ExtResource("2_uwxec")]
+position = Vector2(1496, 704)
+metadata/_edit_group_ = true
+
+[node name="platform47" parent="." unique_id=439596257 instance=ExtResource("2_uwxec")]
+position = Vector2(1272, 704)
+metadata/_edit_group_ = true
+
+[node name="platform48" parent="." unique_id=1858365131 instance=ExtResource("2_uwxec")]
+position = Vector2(1720, 704)
+metadata/_edit_group_ = true
+
+[node name="platform49" parent="." unique_id=649155501 instance=ExtResource("2_uwxec")]
+position = Vector2(-520, 320)
+metadata/_edit_group_ = true
+
+[node name="platform50" parent="." unique_id=1517055408 instance=ExtResource("2_uwxec")]
+position = Vector2(-744, 704)
+metadata/_edit_group_ = true
+
+[node name="platform51" parent="." unique_id=1130742592 instance=ExtResource("2_uwxec")]
+position = Vector2(-520, 704)
+metadata/_edit_group_ = true
+
+[node name="platform52" parent="." unique_id=118624414 instance=ExtResource("2_uwxec")]
+position = Vector2(-744, 320)
+metadata/_edit_group_ = true
+
+[node name="platform53" parent="." unique_id=209892305 instance=ExtResource("2_uwxec")]
+position = Vector2(-296, 704)
+metadata/_edit_group_ = true
+
+[node name="platform54" parent="." unique_id=467892676 instance=ExtResource("2_uwxec")]
+position = Vector2(-296, 320)
+metadata/_edit_group_ = true
+
+[node name="platform55" parent="." unique_id=2060585783 instance=ExtResource("2_uwxec")]
+position = Vector2(152, 320)
+metadata/_edit_group_ = true
+
+[node name="platform56" parent="." unique_id=2078202761 instance=ExtResource("2_uwxec")]
+position = Vector2(-72, 320)
+metadata/_edit_group_ = true
+
+[node name="platform57" parent="." unique_id=519965864 instance=ExtResource("2_uwxec")]
+position = Vector2(376, 320)
+metadata/_edit_group_ = true
+
+[node name="platform58" parent="." unique_id=843013353 instance=ExtResource("2_uwxec")]
+position = Vector2(152, 704)
+metadata/_edit_group_ = true
+
+[node name="platform59" parent="." unique_id=442037709 instance=ExtResource("2_uwxec")]
+position = Vector2(-72, 704)
+metadata/_edit_group_ = true
+
+[node name="platform60" parent="." unique_id=2005962480 instance=ExtResource("2_uwxec")]
+position = Vector2(376, 704)
+metadata/_edit_group_ = true
+
+[node name="platform61" parent="." unique_id=1578401509 instance=ExtResource("2_uwxec")]
+position = Vector2(-1192, 320)
+metadata/_edit_group_ = true
+
+[node name="platform62" parent="." unique_id=1160431569 instance=ExtResource("2_uwxec")]
+position = Vector2(-1416, 704)
+metadata/_edit_group_ = true
+
+[node name="platform63" parent="." unique_id=1901777398 instance=ExtResource("2_uwxec")]
+position = Vector2(-1192, 704)
+metadata/_edit_group_ = true
+
+[node name="platform64" parent="." unique_id=1871400175 instance=ExtResource("2_uwxec")]
+position = Vector2(-1416, 320)
+metadata/_edit_group_ = true
+
+[node name="platform65" parent="." unique_id=775114493 instance=ExtResource("2_uwxec")]
+position = Vector2(-968, 704)
+metadata/_edit_group_ = true
+
+[node name="platform66" parent="." unique_id=1291434037 instance=ExtResource("2_uwxec")]
+position = Vector2(-968, 320)
+metadata/_edit_group_ = true
+
+[node name="platform67" parent="." unique_id=1930582396 instance=ExtResource("2_uwxec")]
+position = Vector2(-2536, 320)
+metadata/_edit_group_ = true
+
+[node name="platform68" parent="." unique_id=1741664792 instance=ExtResource("2_uwxec")]
+position = Vector2(-2760, 704)
+metadata/_edit_group_ = true
+
+[node name="platform69" parent="." unique_id=572880560 instance=ExtResource("2_uwxec")]
+position = Vector2(-2536, 704)
+metadata/_edit_group_ = true
+
+[node name="platform70" parent="." unique_id=1327630416 instance=ExtResource("2_uwxec")]
+position = Vector2(-2760, 320)
+metadata/_edit_group_ = true
+
+[node name="platform71" parent="." unique_id=736865228 instance=ExtResource("2_uwxec")]
+position = Vector2(-2312, 704)
+metadata/_edit_group_ = true
+
+[node name="platform72" parent="." unique_id=1230051310 instance=ExtResource("2_uwxec")]
+position = Vector2(-2312, 320)
+metadata/_edit_group_ = true
+
+[node name="platform73" parent="." unique_id=703698227 instance=ExtResource("2_uwxec")]
+position = Vector2(-1864, 320)
+metadata/_edit_group_ = true
+
+[node name="platform74" parent="." unique_id=962467846 instance=ExtResource("2_uwxec")]
+position = Vector2(-2088, 320)
+metadata/_edit_group_ = true
+
+[node name="platform75" parent="." unique_id=807906448 instance=ExtResource("2_uwxec")]
+position = Vector2(-1640, 320)
+metadata/_edit_group_ = true
+
+[node name="platform76" parent="." unique_id=934742992 instance=ExtResource("2_uwxec")]
+position = Vector2(-1864, 704)
+metadata/_edit_group_ = true
+
+[node name="platform77" parent="." unique_id=1739501981 instance=ExtResource("2_uwxec")]
+position = Vector2(-2088, 704)
+metadata/_edit_group_ = true
+
+[node name="platform78" parent="." unique_id=1954852289 instance=ExtResource("2_uwxec")]
+position = Vector2(-1640, 704)
+metadata/_edit_group_ = true
+
+[node name="platform79" parent="." unique_id=1102098624 instance=ExtResource("2_uwxec")]
+position = Vector2(-3880, 320)
+metadata/_edit_group_ = true
+
+[node name="platform81" parent="." unique_id=298525105 instance=ExtResource("2_uwxec")]
+position = Vector2(-3880, 704)
+metadata/_edit_group_ = true
+
+[node name="platform83" parent="." unique_id=1160330380 instance=ExtResource("2_uwxec")]
+position = Vector2(-3656, 704)
+metadata/_edit_group_ = true
+
+[node name="platform84" parent="." unique_id=1509475592 instance=ExtResource("2_uwxec")]
+position = Vector2(-3656, 320)
+metadata/_edit_group_ = true
+
+[node name="platform86" parent="." unique_id=627640644 instance=ExtResource("2_uwxec")]
+position = Vector2(-3208, 320)
+metadata/_edit_group_ = true
+
+[node name="platform87" parent="." unique_id=2107091642 instance=ExtResource("2_uwxec")]
+position = Vector2(-3432, 320)
+metadata/_edit_group_ = true
+
+[node name="platform88" parent="." unique_id=1691413243 instance=ExtResource("2_uwxec")]
+position = Vector2(-2984, 320)
+metadata/_edit_group_ = true
+
+[node name="platform89" parent="." unique_id=1330838753 instance=ExtResource("2_uwxec")]
+position = Vector2(-3208, 704)
+metadata/_edit_group_ = true
+
+[node name="platform90" parent="." unique_id=1617691246 instance=ExtResource("2_uwxec")]
+position = Vector2(-3432, 704)
+metadata/_edit_group_ = true
+
+[node name="platform91" parent="." unique_id=1155462535 instance=ExtResource("2_uwxec")]
+position = Vector2(-2984, 704)
+metadata/_edit_group_ = true
+
+[node name="platform85" parent="." unique_id=1502955984 instance=ExtResource("2_uwxec")]
+position = Vector2(5872, 416)
+rotation = -1.5707964
+metadata/_edit_group_ = true
+
+[node name="portal" parent="." unique_id=1762740841 instance=ExtResource("3_ah8om")]
+position = Vector2(5872, 616.00024)
+
+[node name="Player2" parent="." unique_id=595369956 instance=ExtResource("1_70nk6")]
+position = Vector2(-3952, 511.99982)
+rotation = 1.5707964
+
+[node name="honey" parent="." unique_id=1731139450 instance=ExtResource("3_1pn4d")]
+position = Vector2(1352, 448.00006)
+
+[node name="honey2" parent="." unique_id=1340950381 instance=ExtResource("3_1pn4d")]
+position = Vector2(1352, 584.00006)
+
+[node name="honey3" parent="." unique_id=1827313325 instance=ExtResource("3_1pn4d")]
+position = Vector2(1192, 448.00006)
+
+[node name="honey4" parent="." unique_id=679106046 instance=ExtResource("3_1pn4d")]
+position = Vector2(1184, 584.00006)
+
+[node name="honey5" parent="." unique_id=1432521205 instance=ExtResource("3_1pn4d")]
+position = Vector2(-1624, 415.99994)
+
+[node name="honey6" parent="." unique_id=1237947179 instance=ExtResource("3_1pn4d")]
+position = Vector2(-1272, 615.99994)
+
+[node name="honey7" parent="." unique_id=623818355 instance=ExtResource("3_1pn4d")]
+position = Vector2(-1904, 615.99994)
+
+[node name="platform80" parent="." unique_id=1909702307 instance=ExtResource("2_uwxec")]
+position = Vector2(-608, 423.99997)
+rotation = -1.3089969
+
+[node name="platform82" parent="." unique_id=995654959 instance=ExtResource("2_uwxec")]
+position = Vector2(23.99998, 432)
+rotation = -1.5707964
+
+[node name="platform93" parent="." unique_id=1641444654 instance=ExtResource("2_uwxec")]
+position = Vector2(263.99997, 592)
+rotation = -1.0471976
+
+[node name="platform92" parent="." unique_id=1176275558 instance=ExtResource("2_uwxec")]
+position = Vector2(-304.00003, 608.00006)
+rotation = -1.8325958
+
+[node name="platform94" parent="." unique_id=818979412 instance=ExtResource("2_uwxec")]
+position = Vector2(-2808, 439.99988)
+rotation = -1.3089969
+
+[node name="platform95" parent="." unique_id=1031945658 instance=ExtResource("2_uwxec")]
+position = Vector2(-2808, 439.99988)
+rotation = -1.3089969
+
+[node name="platform96" parent="." unique_id=1074504757 instance=ExtResource("2_uwxec")]
+position = Vector2(-2655.9998, 583.9999)
+rotation = -1.8325958
+
+[node name="platform97" parent="." unique_id=1608482428 instance=ExtResource("2_uwxec")]
+position = Vector2(-3688.0002, 624)
+rotation = -1.8325958
+
+[node name="platform98" parent="." unique_id=1820511566 instance=ExtResource("2_uwxec")]
+position = Vector2(-3464.0002, 439.99988)
+rotation = -1.8325958
+
+[node name="platform99" parent="." unique_id=1498241233 instance=ExtResource("2_uwxec")]
+position = Vector2(-3240.0002, 607.9999)
+rotation = -4.4505897
+
+[node name="platform100" parent="." unique_id=208548870 instance=ExtResource("2_uwxec")]
+position = Vector2(-3000.0002, 415.99988)
+rotation = -4.4505897
+
+[node name="platform101" parent="." unique_id=1617999501 instance=ExtResource("2_uwxec")]
+position = Vector2(-1896, 439.9999)
+rotation = -1.3089969
+
+[node name="platform102" parent="." unique_id=522051112 instance=ExtResource("2_uwxec")]
+position = Vector2(-1640, 599.99994)
+rotation = -1.3089969
+
+[node name="platform103" parent="." unique_id=1672639850 instance=ExtResource("2_uwxec")]
+position = Vector2(-1295.9999, 439.99988)
+rotation = -1.3089969
+
+[node name="platform104" parent="." unique_id=453218444 instance=ExtResource("2_uwxec")]
+position = Vector2(1280, 512.00006)
+
+[node name="platform105" parent="." unique_id=1630838236 instance=ExtResource("2_uwxec")]
+position = Vector2(784, 624)
+rotation = -1.0471976
+
+[node name="platform106" parent="." unique_id=87143403 instance=ExtResource("2_uwxec")]
+position = Vector2(1544, 416.00006)
+rotation = -1.0471976
+
+[node name="platform107" parent="." unique_id=2124036350 instance=ExtResource("2_uwxec")]
+position = Vector2(1792, 616.00006)
+rotation = -1.0471976
+
+[node name="platform108" parent="." unique_id=2053099894 instance=ExtResource("2_uwxec")]
+position = Vector2(1904, 408)
+rotation = -2.0943952
+
+[node name="platform109" parent="." unique_id=602745677 instance=ExtResource("2_uwxec")]
+position = Vector2(2016, 608)
+rotation = -4.1887903
+
+[node name="honey8" parent="." unique_id=470546290 instance=ExtResource("3_1pn4d")]
+position = Vector2(2784, 392.00012)
+
+[node name="honey9" parent="." unique_id=1076028242 instance=ExtResource("3_1pn4d")]
+position = Vector2(2968, 624.0001)
+
+[node name="honey10" parent="." unique_id=1760852982 instance=ExtResource("3_1pn4d")]
+position = Vector2(3384, 408.00012)
+
+[node name="honey11" parent="." unique_id=1734986403 instance=ExtResource("3_1pn4d")]
+position = Vector2(3320, 616.0001)
+
+[node name="honey12" parent="." unique_id=1601938760 instance=ExtResource("3_1pn4d")]
+position = Vector2(3112, 416.00012)
+
+[node name="platform110" parent="." unique_id=1672963241 instance=ExtResource("2_uwxec")]
+position = Vector2(3688, 416.00012)
+rotation = -1.5707964
+
+[node name="platform111" parent="." unique_id=870854830 instance=ExtResource("2_uwxec")]
+position = Vector2(3936, 616.0001)
+rotation = -1.5707964
+
+[node name="platform112" parent="." unique_id=1422455716 instance=ExtResource("2_uwxec")]
+position = Vector2(4152, 424.00018)
+rotation = -1.5707964
+
+[node name="platform113" parent="." unique_id=815038472 instance=ExtResource("2_uwxec")]
+position = Vector2(4376, 624.0002)
+rotation = -1.5707964
+
+[node name="platform114" parent="." unique_id=791658856 instance=ExtResource("2_uwxec")]
+position = Vector2(4608, 440.00018)
+rotation = -1.5707964
+
+[node name="platform115" parent="." unique_id=2074390030 instance=ExtResource("2_uwxec")]
+position = Vector2(4824, 600.00024)
+rotation = -1.5707964
+
+[node name="platform116" parent="." unique_id=2024643004 instance=ExtResource("2_uwxec")]
+position = Vector2(5080, 424.00012)
+rotation = -1.5707964
+
+[node name="platform117" parent="." unique_id=2135958856 instance=ExtResource("2_uwxec")]
+position = Vector2(5296, 608.0002)
+rotation = -1.5707964
+
+[node name="platform118" parent="." unique_id=1542123672 instance=ExtResource("2_uwxec")]
+position = Vector2(5479.9995, 376.00034)
+rotation = -2.6179938
+
+[node name="platform119" parent="." unique_id=892601595 instance=ExtResource("2_uwxec")]
+position = Vector2(5480, 648.00024)
+rotation = -3.6651917
+
+[connection signal="area_entered" from="portal" to="." method="_on_portal_area_entered"]

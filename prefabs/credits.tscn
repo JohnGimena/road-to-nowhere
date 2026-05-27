@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b0oi8jcnk34st"]
+
+[node name="credits" type="Node2D" unique_id=1188870367]
+
+[node name="Label" type="Label" parent="." unique_id=2058141892]
+offset_right = 40.0
+offset_bottom = 23.0

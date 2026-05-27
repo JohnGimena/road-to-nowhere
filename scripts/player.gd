@@ -1,10 +1,10 @@
 extends CharacterBody2D
 class_name Player
 
+@onready var timer = $Timer
 signal moved
 var food = 500
-var SPEED = 900.0
-const JUMP_VELOCITY = -400.0
+var SPEED = 0
 
 func _physics_process(delta: float) -> void:
 	velocity.x = SPEED
@@ -32,3 +32,9 @@ func _on_hitbox_area_exited(area: Area2D) -> void:
 	if area is Slow:
 		print("fast")
 		SPEED = 900
+
+
+func _on_wait_time_timeout() -> void:
+	SPEED = 900
+	timer.autostart = true
+	timer.start()

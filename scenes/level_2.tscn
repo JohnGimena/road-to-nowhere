@@ -1,3 +1,419 @@
 [gd_scene format=3 uid="uid://j6asb8dnivun"]
 
-[node name="level1" type="Node2D" unique_id=1842866143]
+[ext_resource type="Script" uid="uid://c4mokn8238hr6" path="res://scripts/2ndlevel.gd" id="1_b4j7a"]
+[ext_resource type="PackedScene" uid="uid://b58b7qm6hj1d1" path="res://prefabs/platform.tscn" id="2_wo48x"]
+[ext_resource type="PackedScene" uid="uid://cgd83cuxay0ih" path="res://prefabs/portal.tscn" id="4_ne2mo"]
+[ext_resource type="PackedScene" uid="uid://cb0encbwdvg8o" path="res://prefabs/player.tscn" id="5_6cvei"]
+
+[node name="level2" type="Node2D" unique_id=1842866143]
+script = ExtResource("1_b4j7a")
+
+[node name="platform" parent="." unique_id=1816250513 instance=ExtResource("2_wo48x")]
+position = Vector2(512, 416)
+
+[node name="platform2" parent="." unique_id=869820416 instance=ExtResource("2_wo48x")]
+position = Vector2(288, 800)
+
+[node name="platform3" parent="." unique_id=1117526385 instance=ExtResource("2_wo48x")]
+position = Vector2(512, 800)
+
+[node name="platform4" parent="." unique_id=150048036 instance=ExtResource("2_wo48x")]
+position = Vector2(288, 416)
+
+[node name="platform5" parent="." unique_id=20029264 instance=ExtResource("2_wo48x")]
+position = Vector2(736, 800)
+
+[node name="platform6" parent="." unique_id=2093930839 instance=ExtResource("2_wo48x")]
+position = Vector2(736, 416)
+
+[node name="platform7" parent="." unique_id=1623376830 instance=ExtResource("2_wo48x")]
+position = Vector2(1184, 416)
+
+[node name="platform8" parent="." unique_id=1058344155 instance=ExtResource("2_wo48x")]
+position = Vector2(960, 416)
+
+[node name="platform9" parent="." unique_id=1337607836 instance=ExtResource("2_wo48x")]
+position = Vector2(1408, 416)
+
+[node name="platform10" parent="." unique_id=236771858 instance=ExtResource("2_wo48x")]
+position = Vector2(1184, 800)
+
+[node name="platform11" parent="." unique_id=52087845 instance=ExtResource("2_wo48x")]
+position = Vector2(960, 800)
+
+[node name="platform12" parent="." unique_id=1950406174 instance=ExtResource("2_wo48x")]
+position = Vector2(1408, 800)
+
+[node name="platform13" parent="." unique_id=200633530 instance=ExtResource("2_wo48x")]
+position = Vector2(-832, 416)
+
+[node name="platform14" parent="." unique_id=1693545669 instance=ExtResource("2_wo48x")]
+position = Vector2(-1056, 800)
+
+[node name="platform15" parent="." unique_id=1192769349 instance=ExtResource("2_wo48x")]
+position = Vector2(-832, 800)
+
+[node name="platform16" parent="." unique_id=139596951 instance=ExtResource("2_wo48x")]
+position = Vector2(-1056, 416)
+
+[node name="platform17" parent="." unique_id=1496528041 instance=ExtResource("2_wo48x")]
+position = Vector2(-608, 800)
+
+[node name="platform18" parent="." unique_id=302786202 instance=ExtResource("2_wo48x")]
+position = Vector2(-608, 416)
+
+[node name="platform19" parent="." unique_id=618077604 instance=ExtResource("2_wo48x")]
+position = Vector2(-160, 416)
+
+[node name="platform20" parent="." unique_id=621836247 instance=ExtResource("2_wo48x")]
+position = Vector2(-384, 416)
+
+[node name="platform21" parent="." unique_id=1217277362 instance=ExtResource("2_wo48x")]
+position = Vector2(64, 416)
+
+[node name="platform22" parent="." unique_id=1805155078 instance=ExtResource("2_wo48x")]
+position = Vector2(-160, 800)
+
+[node name="platform23" parent="." unique_id=1774432728 instance=ExtResource("2_wo48x")]
+position = Vector2(-384, 800)
+
+[node name="platform24" parent="." unique_id=19092609 instance=ExtResource("2_wo48x")]
+position = Vector2(64, 800)
+
+[node name="platform25" parent="." unique_id=985811478 instance=ExtResource("2_wo48x")]
+position = Vector2(-2176, 416)
+
+[node name="platform26" parent="." unique_id=793848607 instance=ExtResource("2_wo48x")]
+position = Vector2(-2400, 800)
+
+[node name="platform27" parent="." unique_id=1586732038 instance=ExtResource("2_wo48x")]
+position = Vector2(-2176, 800)
+
+[node name="platform28" parent="." unique_id=852896481 instance=ExtResource("2_wo48x")]
+position = Vector2(-2400, 416)
+
+[node name="platform29" parent="." unique_id=1182755137 instance=ExtResource("2_wo48x")]
+position = Vector2(-1952, 800)
+
+[node name="platform30" parent="." unique_id=1601781563 instance=ExtResource("2_wo48x")]
+position = Vector2(-1952, 416)
+
+[node name="platform31" parent="." unique_id=1574794480 instance=ExtResource("2_wo48x")]
+position = Vector2(-1504, 416)
+
+[node name="platform32" parent="." unique_id=346442058 instance=ExtResource("2_wo48x")]
+position = Vector2(-1728, 416)
+
+[node name="platform33" parent="." unique_id=213519410 instance=ExtResource("2_wo48x")]
+position = Vector2(-1280, 416)
+
+[node name="platform34" parent="." unique_id=1340562214 instance=ExtResource("2_wo48x")]
+position = Vector2(-1504, 800)
+
+[node name="platform35" parent="." unique_id=961079783 instance=ExtResource("2_wo48x")]
+position = Vector2(-1728, 800)
+
+[node name="platform36" parent="." unique_id=1065741458 instance=ExtResource("2_wo48x")]
+position = Vector2(-1280, 800)
+
+[node name="platform37" parent="." unique_id=213198266 instance=ExtResource("2_wo48x")]
+position = Vector2(-3520, 416)
+
+[node name="platform38" parent="." unique_id=719941620 instance=ExtResource("2_wo48x")]
+position = Vector2(-3744, 800)
+
+[node name="platform39" parent="." unique_id=1857134897 instance=ExtResource("2_wo48x")]
+position = Vector2(-3520, 800)
+
+[node name="platform40" parent="." unique_id=427266066 instance=ExtResource("2_wo48x")]
+position = Vector2(-3744, 416)
+
+[node name="platform41" parent="." unique_id=1773299854 instance=ExtResource("2_wo48x")]
+position = Vector2(-3296, 800)
+
+[node name="platform42" parent="." unique_id=1320213676 instance=ExtResource("2_wo48x")]
+position = Vector2(-3296, 416)
+
+[node name="platform43" parent="." unique_id=1076495526 instance=ExtResource("2_wo48x")]
+position = Vector2(-2848, 416)
+
+[node name="platform44" parent="." unique_id=315530905 instance=ExtResource("2_wo48x")]
+position = Vector2(-3072, 416)
+
+[node name="platform45" parent="." unique_id=1686843019 instance=ExtResource("2_wo48x")]
+position = Vector2(-2624, 416)
+
+[node name="platform46" parent="." unique_id=884263369 instance=ExtResource("2_wo48x")]
+position = Vector2(-2848, 800)
+
+[node name="platform47" parent="." unique_id=190655195 instance=ExtResource("2_wo48x")]
+position = Vector2(-3072, 800)
+
+[node name="platform48" parent="." unique_id=727603431 instance=ExtResource("2_wo48x")]
+position = Vector2(-2624, 800)
+
+[node name="platform49" parent="." unique_id=147567315 instance=ExtResource("2_wo48x")]
+position = Vector2(-4864, 416)
+
+[node name="platform50" parent="." unique_id=1330078180 instance=ExtResource("2_wo48x")]
+position = Vector2(-5088, 800)
+
+[node name="platform51" parent="." unique_id=318622794 instance=ExtResource("2_wo48x")]
+position = Vector2(-4864, 800)
+
+[node name="platform52" parent="." unique_id=192315643 instance=ExtResource("2_wo48x")]
+position = Vector2(-5088, 416)
+
+[node name="platform53" parent="." unique_id=1971431648 instance=ExtResource("2_wo48x")]
+position = Vector2(-4640, 800)
+
+[node name="platform54" parent="." unique_id=1643018200 instance=ExtResource("2_wo48x")]
+position = Vector2(-4640, 416)
+
+[node name="platform55" parent="." unique_id=1019737538 instance=ExtResource("2_wo48x")]
+position = Vector2(-4192, 416)
+
+[node name="platform56" parent="." unique_id=1478059295 instance=ExtResource("2_wo48x")]
+position = Vector2(-4416, 416)
+
+[node name="platform57" parent="." unique_id=472658200 instance=ExtResource("2_wo48x")]
+position = Vector2(-3968, 416)
+
+[node name="platform58" parent="." unique_id=518939261 instance=ExtResource("2_wo48x")]
+position = Vector2(-4192, 800)
+
+[node name="platform59" parent="." unique_id=1056600770 instance=ExtResource("2_wo48x")]
+position = Vector2(-4416, 800)
+
+[node name="platform60" parent="." unique_id=531722577 instance=ExtResource("2_wo48x")]
+position = Vector2(-3968, 800)
+
+[node name="platform68" parent="." unique_id=1351918052 instance=ExtResource("2_wo48x")]
+position = Vector2(-5304, 800)
+
+[node name="platform70" parent="." unique_id=1278796684 instance=ExtResource("2_wo48x")]
+position = Vector2(-5304, 416)
+
+[node name="platform79" parent="." unique_id=403375961 instance=ExtResource("2_wo48x")]
+position = Vector2(-6424, 416)
+
+[node name="platform80" parent="." unique_id=1889011332 instance=ExtResource("2_wo48x")]
+position = Vector2(-6648, 800)
+
+[node name="platform81" parent="." unique_id=503472442 instance=ExtResource("2_wo48x")]
+position = Vector2(-6424, 800)
+
+[node name="platform82" parent="." unique_id=790796044 instance=ExtResource("2_wo48x")]
+position = Vector2(-6648, 416)
+
+[node name="platform83" parent="." unique_id=77447634 instance=ExtResource("2_wo48x")]
+position = Vector2(-6200, 800)
+
+[node name="platform84" parent="." unique_id=1464513565 instance=ExtResource("2_wo48x")]
+position = Vector2(-6200, 416)
+
+[node name="platform86" parent="." unique_id=503420939 instance=ExtResource("2_wo48x")]
+position = Vector2(-5752, 416)
+
+[node name="platform87" parent="." unique_id=522137230 instance=ExtResource("2_wo48x")]
+position = Vector2(-5976, 416)
+
+[node name="platform88" parent="." unique_id=934220389 instance=ExtResource("2_wo48x")]
+position = Vector2(-5528, 416)
+
+[node name="platform89" parent="." unique_id=1254890161 instance=ExtResource("2_wo48x")]
+position = Vector2(-5752, 800)
+
+[node name="platform90" parent="." unique_id=705074743 instance=ExtResource("2_wo48x")]
+position = Vector2(-5976, 800)
+
+[node name="platform91" parent="." unique_id=1796303347 instance=ExtResource("2_wo48x")]
+position = Vector2(-5528, 800)
+
+[node name="platform85" parent="." unique_id=2140601236 instance=ExtResource("2_wo48x")]
+position = Vector2(1528, 512)
+rotation = -1.5707964
+
+[node name="Portal" parent="." unique_id=1261484081 instance=ExtResource("4_ne2mo")]
+position = Vector2(1528, 704)
+
+[node name="Player" parent="." unique_id=595369956 instance=ExtResource("5_6cvei")]
+position = Vector2(-6744, 608)
+
+[node name="platform92" parent="." unique_id=124100383 instance=ExtResource("2_wo48x")]
+position = Vector2(-4968, 712)
+rotation = -0.7853982
+
+[node name="platform93" parent="." unique_id=1839702764 instance=ExtResource("2_wo48x")]
+position = Vector2(-4992, 472)
+rotation = 0.5235988
+
+[node name="platform94" parent="." unique_id=1087962094 instance=ExtResource("2_wo48x")]
+position = Vector2(-4664, 680)
+rotation = -1.5707964
+
+[node name="platform95" parent="." unique_id=1578026249 instance=ExtResource("2_wo48x")]
+position = Vector2(-4520, 471.99988)
+rotation = -2.6179938
+
+[node name="platform96" parent="." unique_id=1995027939 instance=ExtResource("2_wo48x")]
+position = Vector2(-4568, 632)
+rotation = -2.6179938
+
+[node name="platform97" parent="." unique_id=1843494071 instance=ExtResource("2_wo48x")]
+position = Vector2(-4160, 688)
+rotation = -1.5707964
+
+[node name="platform98" parent="." unique_id=1835744652 instance=ExtResource("2_wo48x")]
+position = Vector2(-3856, 520)
+rotation = -1.5707964
+
+[node name="platform99" parent="." unique_id=631968859 instance=ExtResource("2_wo48x")]
+position = Vector2(-3648, 608)
+rotation = -1.5707964
+
+[node name="platform100" parent="." unique_id=1639900045 instance=ExtResource("2_wo48x")]
+position = Vector2(-5760, 800)
+rotation = -1.5707964
+
+[node name="platform101" parent="." unique_id=1601333879 instance=ExtResource("2_wo48x")]
+position = Vector2(-5784.0005, 624)
+rotation = -1.8325958
+
+[node name="platform102" parent="." unique_id=1645144832 instance=ExtResource("2_wo48x")]
+position = Vector2(-6448, 520)
+rotation = -1.5707964
+
+[node name="platform103" parent="." unique_id=651118026 instance=ExtResource("2_wo48x")]
+position = Vector2(-6168, 696)
+rotation = -1.5707964
+
+[node name="platform104" parent="." unique_id=1546435328 instance=ExtResource("2_wo48x")]
+position = Vector2(-6064, 504)
+rotation = -3.1415927
+
+[node name="platform105" parent="." unique_id=1811343566 instance=ExtResource("2_wo48x")]
+position = Vector2(-5344, 616)
+rotation = -4.712389
+
+[node name="platform106" parent="." unique_id=1208041073 instance=ExtResource("2_wo48x")]
+position = Vector2(-5576, 536)
+rotation = -4.712389
+
+[node name="platform107" parent="." unique_id=1711232434 instance=ExtResource("2_wo48x")]
+position = Vector2(-3328, 688)
+rotation = -4.1887903
+
+[node name="platform108" parent="." unique_id=1913907392 instance=ExtResource("2_wo48x")]
+position = Vector2(-3064, 520)
+rotation = -4.1887903
+
+[node name="platform109" parent="." unique_id=43534375 instance=ExtResource("2_wo48x")]
+position = Vector2(-2888, 696)
+rotation = -5.2359877
+
+[node name="platform110" parent="." unique_id=215539878 instance=ExtResource("2_wo48x")]
+position = Vector2(-2768, 520.00006)
+rotation = -5.2359877
+
+[node name="platform111" parent="." unique_id=1743037506 instance=ExtResource("2_wo48x")]
+position = Vector2(-2536, 695.99994)
+rotation = -7.3303833
+
+[node name="platform112" parent="." unique_id=1524405190 instance=ExtResource("2_wo48x")]
+position = Vector2(-2288, 520.00006)
+rotation = -7.3303833
+
+[node name="platform113" parent="." unique_id=1566490484 instance=ExtResource("2_wo48x")]
+position = Vector2(-2152, 712)
+rotation = -7.3303833
+
+[node name="platform114" parent="." unique_id=988728754 instance=ExtResource("2_wo48x")]
+position = Vector2(-1896, 600)
+rotation = -7.853982
+
+[node name="platform115" parent="." unique_id=1135429122 instance=ExtResource("2_wo48x")]
+position = Vector2(-1584, 584)
+rotation = -9.424778
+
+[node name="platform116" parent="." unique_id=350651850 instance=ExtResource("2_wo48x")]
+position = Vector2(-1328, 688)
+rotation = -10.995575
+
+[node name="platform117" parent="." unique_id=1462559074 instance=ExtResource("2_wo48x")]
+position = Vector2(-1104, 520)
+rotation = -10.995575
+
+[node name="platform118" parent="." unique_id=2125003825 instance=ExtResource("2_wo48x")]
+position = Vector2(-912, 704)
+rotation = -10.995575
+
+[node name="platform119" parent="." unique_id=2092951621 instance=ExtResource("2_wo48x")]
+position = Vector2(-600, 608)
+rotation = -10.995575
+
+[node name="platform120" parent="." unique_id=1434678203 instance=ExtResource("2_wo48x")]
+position = Vector2(-48, 680)
+rotation = -10.471975
+
+[node name="platform121" parent="." unique_id=140835766 instance=ExtResource("2_wo48x")]
+position = Vector2(-56, 528)
+rotation = -10.471975
+
+[node name="platform122" parent="." unique_id=627836043 instance=ExtResource("2_wo48x")]
+position = Vector2(95.99999, 632)
+rotation = -8.901179
+
+[node name="platform123" parent="." unique_id=1417703736 instance=ExtResource("2_wo48x")]
+position = Vector2(96.000015, 520)
+rotation = -8.901179
+
+[node name="platform124" parent="." unique_id=751724790 instance=ExtResource("2_wo48x")]
+position = Vector2(288, 631.99994)
+rotation = -8.901179
+
+[node name="platform125" parent="." unique_id=1435739718 instance=ExtResource("2_wo48x")]
+position = Vector2(288.00006, 744)
+rotation = -8.901179
+
+[node name="platform126" parent="." unique_id=86158483 instance=ExtResource("2_wo48x")]
+position = Vector2(488, 704.00006)
+rotation = -10.471975
+
+[node name="platform129" parent="." unique_id=1059461408 instance=ExtResource("2_wo48x")]
+position = Vector2(640, 640.00006)
+rotation = -9.162979
+
+[node name="platform130" parent="." unique_id=1561496280 instance=ExtResource("2_wo48x")]
+position = Vector2(800.00006, 568)
+rotation = -9.162979
+
+[node name="platform132" parent="." unique_id=1122631774 instance=ExtResource("2_wo48x")]
+position = Vector2(839.99994, 599.99994)
+rotation = -8.377581
+
+[node name="platform133" parent="." unique_id=1361598706 instance=ExtResource("2_wo48x")]
+position = Vector2(959.99994, 776)
+rotation = -9.948377
+
+[node name="platform134" parent="." unique_id=1712776664 instance=ExtResource("2_wo48x")]
+position = Vector2(984.00006, 632)
+rotation = -9.948377
+
+[node name="platform135" parent="." unique_id=231003114 instance=ExtResource("2_wo48x")]
+position = Vector2(1408, 592)
+rotation = -10.995575
+
+[node name="platform131" parent="." unique_id=2023176653 instance=ExtResource("2_wo48x")]
+position = Vector2(799.99994, 759.99994)
+rotation = -8.377581
+
+[node name="platform127" parent="." unique_id=1602160914 instance=ExtResource("2_wo48x")]
+position = Vector2(432, 584.00006)
+rotation = -10.471975
+
+[node name="platform128" parent="." unique_id=1373128126 instance=ExtResource("2_wo48x")]
+position = Vector2(584, 512.00006)
+rotation = -9.162979
+
+[connection signal="area_entered" from="Portal" to="." method="_on_portal_area_entered"]

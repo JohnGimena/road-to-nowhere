@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://b58b7qm6hj1d1" path="res://prefabs/platform.tscn" id="1_bswci"]
 [ext_resource type="PackedScene" uid="uid://cb0encbwdvg8o" path="res://prefabs/player.tscn" id="2_rus8k"]
 [ext_resource type="PackedScene" uid="uid://cgd83cuxay0ih" path="res://prefabs/portal.tscn" id="3_rus8k"]
-[ext_resource type="PackedScene" uid="uid://1p0eg1qbh7ja" path="res://prefabs/honey.tscn" id="4_5xbjy"]
 
 [node name="level1" type="Node2D" unique_id=1842866143]
 script = ExtResource("1_4nkto")
@@ -249,40 +248,11 @@ rotation = -1.5707964
 position = Vector2(-344, 528)
 rotation = -1.5707964
 
-[node name="honey" parent="." unique_id=1731139450 instance=ExtResource("4_5xbjy")]
-position = Vector2(-3816, 736)
-
-[node name="honey2" parent="." unique_id=459738959 instance=ExtResource("4_5xbjy")]
-position = Vector2(-3336, 472)
-
-[node name="honey3" parent="." unique_id=229418551 instance=ExtResource("4_5xbjy")]
-position = Vector2(-4216, 480)
-
-[node name="honey4" parent="." unique_id=1342433042 instance=ExtResource("4_5xbjy")]
-position = Vector2(-2608, 544)
-
-[node name="honey5" parent="." unique_id=1672677491 instance=ExtResource("4_5xbjy")]
-position = Vector2(-1416, 616)
-
-[node name="honey7" parent="." unique_id=741320477 instance=ExtResource("4_5xbjy")]
-position = Vector2(-664, 744)
-
-[node name="honey8" parent="." unique_id=697769559 instance=ExtResource("4_5xbjy")]
-position = Vector2(216, 504)
-
-[node name="honey9" parent="." unique_id=1761324557 instance=ExtResource("4_5xbjy")]
-position = Vector2(1264, 600)
-
-[node name="honey10" parent="." unique_id=1775545821 instance=ExtResource("4_5xbjy")]
-position = Vector2(784, 624)
-
-[node name="honey6" parent="." unique_id=240160607 instance=ExtResource("4_5xbjy")]
-position = Vector2(-2608, 656)
-
 [node name="Portal" parent="." unique_id=1261484081 instance=ExtResource("3_rus8k")]
 position = Vector2(1528, 704)
 
 [node name="Player" parent="." unique_id=595369956 instance=ExtResource("2_rus8k")]
-position = Vector2(-5216, 688)
+position = Vector2(-5216, 608)
 
 [connection signal="area_entered" from="Portal" to="." method="_on_portal_area_entered"]
+[connection signal="area_entered" from="Portal" to="Player" method="_on_portal_area_entered"]

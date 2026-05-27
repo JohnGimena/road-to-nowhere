@@ -1,11 +1,9 @@
 extends Node2D
 class_name levelOne
 
-@onready var level2 = levelTwo
 @onready var portal = $Portal
-var complete = false
-
+@onready var player = $Player
 
 func _on_portal_area_entered(area: Area2D) -> void:
-	complete = true
 	print("level complete")
+	get_tree().change_scene_to_file("res://prefabs/level_complete.tscn")

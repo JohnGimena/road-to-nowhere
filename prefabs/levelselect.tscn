@@ -15,7 +15,7 @@ script = ExtResource("1_0biws")
 offset_top = 64.0
 offset_right = 192.0
 offset_bottom = 128.0
-text = "Level 1"
+text = "Road 1"
 script = ExtResource("1_ijtx8")
 metadata/_edit_use_anchors_ = true
 
@@ -31,8 +31,7 @@ offset_left = 240.0
 offset_top = 64.0
 offset_right = 432.0
 offset_bottom = 128.0
-disabled = true
-text = "Level 2"
+text = "Road 2"
 script = ExtResource("3_d4k1v")
 metadata/_edit_use_anchors_ = true
 
@@ -41,7 +40,7 @@ offset_left = 480.0
 offset_top = 64.0
 offset_right = 672.0
 offset_bottom = 128.0
-text = "Level 3"
+text = "Road 3"
 script = ExtResource("4_ifxm3")
 metadata/_edit_use_anchors_ = true
 
@@ -50,7 +49,8 @@ offset_left = 720.0
 offset_top = 64.0
 offset_right = 912.0
 offset_bottom = 128.0
-text = "Level 4"
+disabled = true
+text = "Road 4:"
 script = ExtResource("5_c01aa")
 metadata/_edit_use_anchors_ = true
 
@@ -59,7 +59,8 @@ offset_left = 960.0
 offset_top = 64.0
 offset_right = 1152.0
 offset_bottom = 128.0
-text = "Level 5"
+disabled = true
+text = "Road 5:"
 script = ExtResource("6_xmps8")
 metadata/_edit_use_anchors_ = true
 
