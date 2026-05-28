@@ -3,7 +3,7 @@ class_name Player2
 
 @onready var timer = $Timer
 signal moved
-var food = 560
+var food = 500
 var SPEED = 0
 
 func _physics_process(delta: float) -> void:

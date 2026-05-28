@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://bb2qxiankp4lk"]
+
+[ext_resource type="Script" uid="uid://ga7pfb0t0uge" path="res://scripts/player_3.gd" id="1_45n1m"]
+[ext_resource type="Texture2D" uid="uid://divuaap2jtdd6" path="res://icon.svg" id="1_gtar0"]
+[ext_resource type="Script" uid="uid://dimcci7bjk5nq" path="res://scripts/fuel.gd" id="3_nqrn0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_r66lb"]
+radius = 24.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sweqy"]
+size = Vector2(64, 64)
+
+[node name="Player" type="CharacterBody2D" unique_id=595369956]
+script = ExtResource("1_45n1m")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2073948414]
+shape = SubResource("CircleShape2D_r66lb")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=894824018]
+
+[node name="CollisionBox" type="CollisionShape2D" parent="Hitbox" unique_id=619725076]
+shape = SubResource("RectangleShape2D_sweqy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=324909716]
+position = Vector2(9.536743e-07, 9.536743e-07)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_gtar0")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1806856737]
+process_callback = 0
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_horizontal_offset = -0.35
+drag_vertical_offset = -0.35
+drag_left_margin = 0.0
+drag_top_margin = 0.0
+drag_right_margin = 0.0
+drag_bottom_margin = 0.0
+
+[node name="WaitTime" type="Timer" parent="." unique_id=101426622]
+wait_time = 3.0
+one_shot = true
+autostart = true
+
+[node name="Timer" type="Timer" parent="." unique_id=371747006]
+wait_time = 0.05
+
+[node name="FuelUI" type="CanvasLayer" parent="." unique_id=675586902]
+
+[node name="Control" type="Control" parent="FuelUI" unique_id=1002439210]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Fuel" type="Label" parent="FuelUI/Control" unique_id=1517244548]
+layout_mode = 0
+offset_right = 85.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 32
+text = "Food:"
+script = ExtResource("3_nqrn0")
+
+[connection signal="moved" from="." to="FuelUI/Control/Fuel" method="_on_player_moved"]
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="area_exited" from="Hitbox" to="." method="_on_hitbox_area_exited"]
+[connection signal="timeout" from="WaitTime" to="." method="_on_wait_time_timeout"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

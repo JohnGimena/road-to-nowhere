@@ -1,3 +1,18 @@
 [gd_scene format=3 uid="uid://b4eny1ywg01r1"]
 
+[ext_resource type="PackedScene" uid="uid://bb2qxiankp4lk" path="res://prefabs/player3.tscn" id="1_6malg"]
+[ext_resource type="PackedScene" uid="uid://b58b7qm6hj1d1" path="res://prefabs/platform.tscn" id="1_rbbjd"]
+
 [node name="level4" type="Node2D" unique_id=1842866143]
+
+[node name="Player" parent="." unique_id=595369956 instance=ExtResource("1_6malg")]
+position = Vector2(-8, 192)
+
+[node name="platform" parent="." unique_id=1816250513 instance=ExtResource("1_rbbjd")]
+position = Vector2(-352, 504)
+
+[node name="platform2" parent="." unique_id=1280075652 instance=ExtResource("1_rbbjd")]
+position = Vector2(-8, 512)
+
+[node name="platform3" parent="." unique_id=1923720448 instance=ExtResource("1_rbbjd")]
+position = Vector2(280, 504)

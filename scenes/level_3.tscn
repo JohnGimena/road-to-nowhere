@@ -5,17 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://b58b7qm6hj1d1" path="res://prefabs/platform.tscn" id="2_uwxec"]
 [ext_resource type="PackedScene" uid="uid://1p0eg1qbh7ja" path="res://prefabs/honey.tscn" id="3_1pn4d"]
 [ext_resource type="PackedScene" uid="uid://cgd83cuxay0ih" path="res://prefabs/portal.tscn" id="3_ah8om"]
-[ext_resource type="Texture2D" uid="uid://gogu5y3fvx7b" path="res://prefabs/images.jpg" id="6_p6vls"]
 
 [node name="level3" type="Node2D" unique_id=1842866143]
 rotation = -1.5707964
 script = ExtResource("1_ah8om")
-
-[node name="Images" type="Sprite2D" parent="." unique_id=554048143]
-position = Vector2(967.99994, 504.00006)
-rotation = 1.5707964
-scale = Vector2(38.528065, 38.528065)
-texture = ExtResource("6_p6vls")
 metadata/_edit_lock_ = true
 
 [node name="platform" parent="." unique_id=1816250513 instance=ExtResource("2_uwxec")]
@@ -370,13 +363,8 @@ metadata/_edit_group_ = true
 position = Vector2(-2984, 704)
 metadata/_edit_group_ = true
 
-[node name="platform85" parent="." unique_id=1502955984 instance=ExtResource("2_uwxec")]
-position = Vector2(5872, 416)
-rotation = -1.5707964
-metadata/_edit_group_ = true
-
 [node name="portal" parent="." unique_id=1762740841 instance=ExtResource("3_ah8om")]
-position = Vector2(5872, 616.00024)
+position = Vector2(6032, 512.00024)
 
 [node name="Player2" parent="." unique_id=595369956 instance=ExtResource("1_70nk6")]
 position = Vector2(-3952, 511.99982)
@@ -535,6 +523,14 @@ rotation = -2.6179938
 
 [node name="platform119" parent="." unique_id=892601595 instance=ExtResource("2_uwxec")]
 position = Vector2(5480, 648.00024)
+rotation = -3.6651917
+
+[node name="platform120" parent="." unique_id=1429655404 instance=ExtResource("2_uwxec")]
+position = Vector2(5943.9995, 376.00027)
+rotation = -2.6179938
+
+[node name="platform121" parent="." unique_id=532431882 instance=ExtResource("2_uwxec")]
+position = Vector2(5944, 648.0002)
 rotation = -3.6651917
 
 [connection signal="area_entered" from="portal" to="." method="_on_portal_area_entered"]
