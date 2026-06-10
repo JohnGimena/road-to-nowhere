@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://cb0encbwdvg8o"]
 
 [ext_resource type="Script" uid="uid://ddjrupqhhpxmp" path="res://scripts/player.gd" id="1_onrkg"]
-[ext_resource type="Texture2D" uid="uid://divuaap2jtdd6" path="res://icon.svg" id="2_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://dcma1q3476kjy" path="res://prefabs/New Piskel.png" id="2_r66lb"]
+[ext_resource type="Texture2D" uid="uid://dxdo25ug5fi5y" path="res://prefabs/New Piskel (1).png" id="3_1txc5"]
 [ext_resource type="Script" uid="uid://dimcci7bjk5nq" path="res://scripts/fuel.gd" id="3_i3pqv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_r66lb"]
@@ -22,9 +23,17 @@ shape = SubResource("CircleShape2D_r66lb")
 shape = SubResource("RectangleShape2D_sweqy")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=324909716]
-position = Vector2(9.536743e-07, 9.536743e-07)
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("2_i3pqv")
+texture_filter = 1
+rotation = 1.5707964
+scale = Vector2(2, 2)
+texture = ExtResource("2_r66lb")
+
+[node name="stalk" type="Sprite2D" parent="." unique_id=1795185027]
+texture_filter = 1
+position = Vector2(-8, 0)
+rotation = 1.5707964
+scale = Vector2(2, 2)
+texture = ExtResource("3_1txc5")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1806856737]
 process_callback = 0
@@ -38,7 +47,7 @@ drag_right_margin = 0.0
 drag_bottom_margin = 0.0
 
 [node name="WaitTime" type="Timer" parent="." unique_id=101426622]
-wait_time = 3.0
+wait_time = 3.5
 one_shot = true
 autostart = true
 

@@ -2,16 +2,29 @@ extends CharacterBody2D
 class_name Player
 
 @onready var timer = $Timer
+@onready var waitTimer = $WaitTime
+@onready var salk = $stalk
 signal moved
+signal started
 var food = 500
+var tilt = 0.1
 var SPEED = 0
+
+func _ready() -> void:
+	waitTimer.start()
+
+func _process(delta: float) -> void:
+	started.emit(waitTimer.time_left)
+	
 
 func _physics_process(delta: float) -> void:
 	velocity.x = SPEED
-	var yDirection := Input.get_axis("ui_up", "ui_down")
+	var yDirection = Input.get_axis("up", "down")
 	if yDirection:
-		velocity.y = yDirection * SPEED
+		rotate(yDirection * tilt * delta)
+		velocity.y = yDirection * SPEED / 2
 	else:
+		rotation = 0 
 		velocity.y = move_toward(velocity.y, 0, SPEED)
 
 	move_and_slide()

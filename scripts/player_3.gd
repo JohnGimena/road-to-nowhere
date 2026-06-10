@@ -2,13 +2,23 @@ extends CharacterBody2D
 class_name Player3
 
 @onready var timer = $Timer
+@onready var waitTimer = $WaitTime
 signal moved
+signal started
 var food = 1000
 var SPEED = 0
 
+func _ready() -> void:
+	waitTimer.start()
+
+func _process(delta: float) -> void:
+	started.emit(waitTimer.time_left)
+	if waitTimer.timeout:
+		started.emit("end")
+
 func _physics_process(delta: float) -> void:
 	velocity.y = SPEED 
-	var xDirection := Input.get_axis("ui_left", "ui_right")
+	var xDirection := Input.get_axis("left", "right")
 	if xDirection:
 		velocity.x = xDirection * SPEED
 	else:
