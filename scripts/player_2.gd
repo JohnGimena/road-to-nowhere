@@ -3,10 +3,12 @@ class_name Player2
 
 @onready var timer = $Timer
 @onready var waitTimer = $WaitTime
+@onready var winEndlag = $winEndlag
+@onready var slowTimer = $slowTimer
 @onready var stalk = $stalk
 signal moved
 signal started
-var food = 500
+var food = 800
 var tilt = 0.1
 var SPEED = 0
 
@@ -43,14 +45,27 @@ func _on_hitbox_area_entered(area: Area2D) -> void:
 	if area is Slow:
 		print("slow")
 		SPEED = 200
+	if area is Portal:
+		timer.autostart = false
+		timer.stop()
+		slowTimer.start()
 
 func _on_hitbox_area_exited(area: Area2D) -> void:
 	if area is Slow:
 		print("fast")
 		SPEED = 900
+	if area is Portal:
+		winEndlag.start()
 
 
 func _on_wait_time_timeout() -> void:
 	SPEED = 900
 	timer.autostart = true
 	timer.start()
+
+func _on_slow_timer_timeout() -> void:
+	SPEED = SPEED * 0.75
+
+
+func _on_win_endlag_timeout() -> void:
+	get_tree().change_scene_to_file("res://prefabs/level_complete.tscn")

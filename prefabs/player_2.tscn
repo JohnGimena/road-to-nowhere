@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://pgtddui3mpj8" path="res://scripts/player_2.gd" id="1_318j7"]
 [ext_resource type="Texture2D" uid="uid://dcma1q3476kjy" path="res://prefabs/New Piskel.png" id="2_11gfl"]
 [ext_resource type="Texture2D" uid="uid://dxdo25ug5fi5y" path="res://prefabs/New Piskel (1).png" id="3_318j7"]
-[ext_resource type="Script" uid="uid://dimcci7bjk5nq" path="res://scripts/fuel.gd" id="3_mt4d5"]
+[ext_resource type="Script" uid="uid://8n73byapexkp" path="res://scripts/fuel2.gd" id="4_318j7"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_r66lb"]
 radius = 24.0
@@ -53,6 +53,12 @@ autostart = true
 [node name="Timer" type="Timer" parent="." unique_id=371747006]
 wait_time = 0.05
 
+[node name="winEndlag" type="Timer" parent="." unique_id=706327718]
+wait_time = 0.3
+
+[node name="slowTimer" type="Timer" parent="." unique_id=926152626]
+wait_time = 0.1
+
 [node name="FuelUI" type="CanvasLayer" parent="." unique_id=675586902]
 
 [node name="Control" type="Control" parent="FuelUI" unique_id=1002439210]
@@ -66,12 +72,14 @@ layout_mode = 0
 offset_right = 85.0
 offset_bottom = 45.0
 theme_override_font_sizes/font_size = 32
-text = "Food:"
-script = ExtResource("3_mt4d5")
+text = "Food Supply: 80"
+script = ExtResource("4_318j7")
 metadata/_edit_group_ = true
 
-[connection signal="moved" from="." to="FuelUI/Control/Fuel" method="_on_player_moved"]
+[connection signal="moved" from="." to="FuelUI/Control/Fuel" method="_on_player_2_moved"]
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
 [connection signal="area_exited" from="Hitbox" to="." method="_on_hitbox_area_exited"]
 [connection signal="timeout" from="WaitTime" to="." method="_on_wait_time_timeout"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="winEndlag" to="." method="_on_win_endlag_timeout"]
+[connection signal="timeout" from="slowTimer" to="." method="_on_slow_timer_timeout"]

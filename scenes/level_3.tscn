@@ -1,7 +1,6 @@
 [gd_scene format=4 uid="uid://cpnalureh5fld"]
 
 [ext_resource type="PackedScene" uid="uid://jdklck34mmc1" path="res://prefabs/player_2.tscn" id="1_70nk6"]
-[ext_resource type="Script" uid="uid://bmqi2wxbk8hlj" path="res://scripts/3rdLevel.gd" id="1_ah8om"]
 [ext_resource type="PackedScene" uid="uid://b58b7qm6hj1d1" path="res://prefabs/platform.tscn" id="2_uwxec"]
 [ext_resource type="Texture2D" uid="uid://dnf224w77fok2" path="res://prefabs/New Piskel (2).png" id="2_wae8j"]
 [ext_resource type="PackedScene" uid="uid://1p0eg1qbh7ja" path="res://prefabs/honey.tscn" id="3_1pn4d"]
@@ -25,7 +24,6 @@ sources/0 = SubResource("TileSetAtlasSource_ha73p")
 
 [node name="level3" type="Node2D" unique_id=1842866143]
 rotation = -1.5707964
-script = ExtResource("1_ah8om")
 metadata/_edit_lock_ = true
 
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=149278531]

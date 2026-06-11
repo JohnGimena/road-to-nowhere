@@ -54,6 +54,12 @@ autostart = true
 [node name="Timer" type="Timer" parent="." unique_id=371747006]
 wait_time = 0.05
 
+[node name="slowTimer" type="Timer" parent="." unique_id=501527943]
+wait_time = 0.1
+
+[node name="winEndlag" type="Timer" parent="." unique_id=1459043150]
+wait_time = 0.3
+
 [node name="FuelUI" type="CanvasLayer" parent="." unique_id=675586902]
 
 [node name="Control" type="Control" parent="FuelUI" unique_id=1002439210]
@@ -67,7 +73,7 @@ layout_mode = 0
 offset_right = 85.0
 offset_bottom = 45.0
 theme_override_font_sizes/font_size = 32
-text = "Food:"
+text = "Food Supply: 50"
 script = ExtResource("3_i3pqv")
 
 [connection signal="moved" from="." to="FuelUI/Control/Fuel" method="_on_player_moved"]
@@ -75,3 +81,5 @@ script = ExtResource("3_i3pqv")
 [connection signal="area_exited" from="Hitbox" to="." method="_on_hitbox_area_exited"]
 [connection signal="timeout" from="WaitTime" to="." method="_on_wait_time_timeout"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="slowTimer" to="." method="_on_slow_timeout"]
+[connection signal="timeout" from="winEndlag" to="." method="_on_win_endlag_timeout"]

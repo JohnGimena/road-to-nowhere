@@ -1,6 +1,5 @@
 [gd_scene format=4 uid="uid://dxc6b8dqbsjyx"]
 
-[ext_resource type="Script" uid="uid://2tsmhiwnbmjl" path="res://scripts/1stlevel.gd" id="1_4nkto"]
 [ext_resource type="PackedScene" uid="uid://b58b7qm6hj1d1" path="res://prefabs/platform.tscn" id="1_bswci"]
 [ext_resource type="Texture2D" uid="uid://dnf224w77fok2" path="res://prefabs/New Piskel (2).png" id="2_pa8r4"]
 [ext_resource type="PackedScene" uid="uid://cb0encbwdvg8o" path="res://prefabs/player.tscn" id="2_rus8k"]
@@ -23,7 +22,6 @@ texture = ExtResource("2_pa8r4")
 sources/0 = SubResource("TileSetAtlasSource_15mv3")
 
 [node name="level1" type="Node2D" unique_id=1842866143]
-script = ExtResource("1_4nkto")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1552964759]
 texture_filter = 1
@@ -281,8 +279,9 @@ rotation = -2.6179938
 position = Vector2(-344, 528)
 rotation = -1.5707964
 
-[node name="Portal" parent="." unique_id=1261484081 instance=ExtResource("3_rus8k")]
-position = Vector2(1904, 720)
+[node name="portal" parent="." unique_id=1762740841 instance=ExtResource("3_rus8k")]
+position = Vector2(1920, 720)
+metadata/_edit_group_ = true
 
 [node name="Player" parent="." unique_id=595369956 instance=ExtResource("2_rus8k")]
 position = Vector2(-5216, 608)
@@ -292,7 +291,5 @@ position = Vector2(-5216, 608)
 [node name="Start" parent="CanvasLayer" unique_id=75648659 instance=ExtResource("7_15mv3")]
 script = ExtResource("8_e3sih")
 
-[connection signal="area_entered" from="Portal" to="." method="_on_portal_area_entered"]
-[connection signal="area_entered" from="Portal" to="Player" method="_on_portal_area_entered"]
 [connection signal="moved" from="Player" to="CanvasLayer/Start" method="_on_player_moved"]
 [connection signal="started" from="Player" to="CanvasLayer/Start" method="_on_player_started"]

@@ -4,12 +4,13 @@
 [ext_resource type="Script" uid="uid://dpt381k21kmhl" path="res://scripts/tunnel.gd" id="1_y2eew"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gbxor"]
-size = Vector2(32, 208)
+size = Vector2(304, 208)
 
 [node name="portal" type="Area2D" unique_id=1762740841]
 script = ExtResource("1_y2eew")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1110613615]
+position = Vector2(128, 0)
 shape = SubResource("RectangleShape2D_gbxor")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1175887588]
