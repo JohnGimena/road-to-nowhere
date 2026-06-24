@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://cb0encbwdvg8o" path="res://prefabs/player.tscn" id="2_rus8k"]
 [ext_resource type="PackedScene" uid="uid://cgd83cuxay0ih" path="res://prefabs/portal.tscn" id="3_rus8k"]
 [ext_resource type="PackedScene" uid="uid://c543rm43g5qvu" path="res://prefabs/start.tscn" id="7_15mv3"]
+[ext_resource type="PackedScene" uid="uid://1p0eg1qbh7ja" path="res://prefabs/honey.tscn" id="7_pa8r4"]
+[ext_resource type="PackedScene" uid="uid://b4412s68sk5hs" path="res://prefabs/apple.tscn" id="8_15mv3"]
 [ext_resource type="Script" uid="uid://c08wnms0nffom" path="res://scripts/start.gd" id="8_e3sih"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_15mv3"]
@@ -112,6 +114,7 @@ position = Vector2(-2176, 416)
 
 [node name="platform26" parent="." unique_id=793848607 instance=ExtResource("1_bswci")]
 position = Vector2(-2400, 800)
+metadata/_edit_lock_ = true
 
 [node name="platform27" parent="." unique_id=1586732038 instance=ExtResource("1_bswci")]
 position = Vector2(-2176, 800)
@@ -163,12 +166,14 @@ position = Vector2(-3296, 416)
 
 [node name="platform43" parent="." unique_id=1076495526 instance=ExtResource("1_bswci")]
 position = Vector2(-2848, 416)
+metadata/_edit_lock_ = true
 
 [node name="platform44" parent="." unique_id=315530905 instance=ExtResource("1_bswci")]
 position = Vector2(-3072, 416)
 
 [node name="platform45" parent="." unique_id=1686843019 instance=ExtResource("1_bswci")]
 position = Vector2(-2624, 416)
+metadata/_edit_lock_ = true
 
 [node name="platform46" parent="." unique_id=884263369 instance=ExtResource("1_bswci")]
 position = Vector2(-2848, 800)
@@ -178,6 +183,7 @@ position = Vector2(-3072, 800)
 
 [node name="platform48" parent="." unique_id=727603431 instance=ExtResource("1_bswci")]
 position = Vector2(-2624, 800)
+metadata/_edit_lock_ = true
 
 [node name="platform49" parent="." unique_id=147567315 instance=ExtResource("1_bswci")]
 position = Vector2(-4864, 416)
@@ -290,6 +296,57 @@ position = Vector2(-5216, 608)
 
 [node name="Start" parent="CanvasLayer" unique_id=75648659 instance=ExtResource("7_15mv3")]
 script = ExtResource("8_e3sih")
+
+[node name="honey" parent="." unique_id=1731139450 instance=ExtResource("7_pa8r4")]
+position = Vector2(-3240, 472)
+
+[node name="honey2" parent="." unique_id=1550606749 instance=ExtResource("7_pa8r4")]
+position = Vector2(-2128, 608)
+
+[node name="Apple" parent="." unique_id=1715965595 instance=ExtResource("8_15mv3")]
+position = Vector2(-3240, 752)
+
+[node name="Apple3" parent="." unique_id=319149061 instance=ExtResource("8_15mv3")]
+position = Vector2(-3160, 752)
+
+[node name="Apple5" parent="." unique_id=774587911 instance=ExtResource("8_15mv3")]
+position = Vector2(-3328, 752)
+
+[node name="Apple8" parent="." unique_id=1159187243 instance=ExtResource("8_15mv3")]
+position = Vector2(-2808, 472)
+
+[node name="Apple10" parent="." unique_id=1253407402 instance=ExtResource("8_15mv3")]
+position = Vector2(-2728, 472)
+
+[node name="Apple12" parent="." unique_id=571072483 instance=ExtResource("8_15mv3")]
+position = Vector2(-2648, 472)
+
+[node name="Apple13" parent="." unique_id=523813646 instance=ExtResource("8_15mv3")]
+position = Vector2(-2848, 528)
+
+[node name="Apple15" parent="." unique_id=996524369 instance=ExtResource("8_15mv3")]
+position = Vector2(-2768, 528)
+
+[node name="Apple17" parent="." unique_id=569553606 instance=ExtResource("8_15mv3")]
+position = Vector2(-2688, 528)
+
+[node name="Apple9" parent="." unique_id=675291758 instance=ExtResource("8_15mv3")]
+position = Vector2(-3696, 688)
+
+[node name="Apple11" parent="." unique_id=1844316090 instance=ExtResource("8_15mv3")]
+position = Vector2(-3616, 688)
+
+[node name="Apple14" parent="." unique_id=262295738 instance=ExtResource("8_15mv3")]
+position = Vector2(-3536, 688)
+
+[node name="Apple16" parent="." unique_id=183601085 instance=ExtResource("8_15mv3")]
+position = Vector2(-3736, 744)
+
+[node name="Apple18" parent="." unique_id=820796829 instance=ExtResource("8_15mv3")]
+position = Vector2(-3656, 744)
+
+[node name="Apple19" parent="." unique_id=246898947 instance=ExtResource("8_15mv3")]
+position = Vector2(-3576, 744)
 
 [connection signal="moved" from="Player" to="CanvasLayer/Start" method="_on_player_moved"]
 [connection signal="started" from="Player" to="CanvasLayer/Start" method="_on_player_started"]

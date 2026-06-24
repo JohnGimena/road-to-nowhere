@@ -36,15 +36,15 @@ scale = Vector2(2, 2)
 texture = ExtResource("3_1txc5")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1806856737]
+zoom = Vector2(1.3, 1.3)
 process_callback = 0
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
 drag_horizontal_enabled = true
-drag_vertical_enabled = true
 drag_horizontal_offset = -0.35
 drag_vertical_offset = -0.35
 drag_left_margin = 0.0
-drag_top_margin = 0.0
 drag_right_margin = 0.0
-drag_bottom_margin = 0.0
 
 [node name="WaitTime" type="Timer" parent="." unique_id=101426622]
 wait_time = 3.5

@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://b4412s68sk5hs"]
+
+[ext_resource type="Script" uid="uid://cu8pnxijuk5rh" path="res://scripts/apple.gd" id="1_5v1qd"]
+[ext_resource type="Texture2D" uid="uid://4qm26mlldauu" path="res://prefabs/apple.png" id="1_sblxh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5v1qd"]
+radius = 16.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w03ox"]
+atlas = ExtResource("1_sblxh")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30sqt"]
+atlas = ExtResource("1_sblxh")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ibi8"]
+atlas = ExtResource("1_sblxh")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fcfy"]
+atlas = ExtResource("1_sblxh")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3mhqo"]
+atlas = ExtResource("1_sblxh")
+region = Rect2(0, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81jhp"]
+atlas = ExtResource("1_sblxh")
+region = Rect2(0, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8eakx"]
+atlas = ExtResource("1_sblxh")
+region = Rect2(0, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o8lec"]
+atlas = ExtResource("1_sblxh")
+region = Rect2(0, 224, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r8v11"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w03ox")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_30sqt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ibi8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2fcfy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3mhqo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_81jhp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8eakx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o8lec")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 12.0
+}]
+
+[node name="Apple" type="Area2D" unique_id=1715965595]
+script = ExtResource("1_5v1qd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2117333172]
+shape = SubResource("CircleShape2D_5v1qd")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=49723899]
+texture_filter = 1
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_r8v11")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.69074845
+
+[node name="Despawn" type="Timer" parent="." unique_id=1076253840]
+wait_time = 0.2
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Despawn" to="." method="_on_despawn_timeout"]

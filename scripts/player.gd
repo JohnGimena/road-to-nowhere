@@ -8,6 +8,7 @@ class_name Player
 @onready var winEndlag = $winEndlag
 signal moved
 signal started
+var damage = 1
 var food = 500
 var tilt = 0.1
 var SPEED = 0
@@ -17,13 +18,12 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	started.emit(waitTimer.time_left)
-	
 
 func _physics_process(delta: float) -> void:
 	velocity.x = SPEED
 	var yDirection = Input.get_axis("up", "down")
 	if yDirection:
-		rotate(yDirection * tilt * delta)
+		rotation_degrees = 25 * yDirection
 		stalk.rotate(yDirection * tilt * delta * 5)
 		velocity.y = yDirection * SPEED / 2
 	else:
@@ -34,7 +34,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _on_timer_timeout() -> void:
-	food -= 1
+	food -= damage
 	moved.emit(food)
 
 	if food <= 0:
@@ -44,14 +44,18 @@ func _on_hitbox_area_entered(area: Area2D) -> void:
 	if area is Slow:
 		print("slow")
 		SPEED = 200
+		damage = 3
 	if area is Portal:
 		timer.autostart = false
 		timer.stop()
 		slowTimer.start()
+	if area is Apple:
+		food += 100
 
 func _on_hitbox_area_exited(area: Area2D) -> void:
 	if area is Slow:
 		print("fast")
+		damage = 1
 		SPEED = 900
 	if area is Portal:
 		winEndlag.start()
