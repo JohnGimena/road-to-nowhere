@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://w481qet7bsai"]
+
+[ext_resource type="Texture2D" uid="uid://dcma1q3476kjy" path="res://prefabs/New Piskel.png" id="1_u2u2h"]
+[ext_resource type="Script" uid="uid://td8o3ah2476e" path="res://scripts/after_image.gd" id="2_nwqvv"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=750132891]
+modulate = Color(0.56078434, 0.56078434, 0.56078434, 1)
+self_modulate = Color(0.012617188, 0.012617188, 0.012617188, 0.39215687)
+z_index = -1
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("1_u2u2h")
+script = ExtResource("2_nwqvv")
+
+[node name="duration" type="Timer" parent="." unique_id=252425227]
+physics_interpolation_mode = 1
+wait_time = 0.1
+autostart = true
+
+[connection signal="timeout" from="duration" to="." method="_on_duration_timeout"]

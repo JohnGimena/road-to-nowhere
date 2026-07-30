@@ -1,17 +1,20 @@
 [gd_scene format=3 uid="uid://b58b7qm6hj1d1"]
 
-[ext_resource type="Texture2D" uid="uid://divuaap2jtdd6" path="res://icon.svg" id="1_mi635"]
+[ext_resource type="Script" uid="uid://bcn8dudo3ny5c" path="res://scripts/platform.gd" id="1_xo78u"]
+[ext_resource type="Texture2D" uid="uid://hsx4v72fws3x" path="res://prefabs/newWall.png" id="2_xo78u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s8bxr"]
 size = Vector2(224, 16)
 
 [node name="platform" type="StaticBody2D" unique_id=1816250513]
+script = ExtResource("1_xo78u")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=528452456]
-modulate = Color(1, 1, 1, 0.33333334)
+texture_filter = 1
 position = Vector2(-1.1368684e-13, 0)
-scale = Vector2(1.75, 0.24999999)
-texture = ExtResource("1_mi635")
+rotation = 1.5707964
+scale = Vector2(2, 2)
+texture = ExtResource("2_xo78u")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1607278031]
 visible = false

@@ -1,23 +1,69 @@
 [gd_scene format=3 uid="uid://bif0kdc7fi8s0"]
 
 [ext_resource type="Script" uid="uid://belipoxx4l58" path="res://scripts/levelselect.gd" id="1_0biws"]
-[ext_resource type="Script" uid="uid://cko0yrrs77mdp" path="res://scripts/level_1.gd" id="1_ijtx8"]
 [ext_resource type="Script" uid="uid://kohcbcailpyr" path="res://scripts/return_menu.gd" id="2_0biws"]
-[ext_resource type="Script" uid="uid://x8rka4576oog" path="res://scripts/level_2.gd" id="3_d4k1v"]
-[ext_resource type="Script" uid="uid://sv0ak2ntkj5q" path="res://scripts/level_3.gd" id="4_ifxm3"]
-[ext_resource type="Script" uid="uid://dt5w8pjhmaurn" path="res://scripts/level_4.gd" id="5_c01aa"]
-[ext_resource type="Script" uid="uid://chw8t1foo853o" path="res://scripts/level_5.gd" id="6_xmps8"]
+[ext_resource type="Texture2D" uid="uid://d18pcr8tqquvq" path="res://prefabs/level2sprite.png" id="2_ijtx8"]
+[ext_resource type="Script" uid="uid://ciqlwarir6g7t" path="res://scripts/level1texture.gd" id="3_0biws"]
+[ext_resource type="Texture2D" uid="uid://dpk25gnm46d6d" path="res://prefabs/level1sprite.png" id="4_0biws"]
+[ext_resource type="Script" uid="uid://dtc3dwujaj3ad" path="res://scripts/texture_button_2.gd" id="5_d4k1v"]
+[ext_resource type="Texture2D" uid="uid://cfjik28j5tiyw" path="res://prefabs/level3sprite.png" id="6_ifxm3"]
+[ext_resource type="Script" uid="uid://cj1lun0ybtejh" path="res://scripts/texture_button_3.gd" id="7_c01aa"]
 
 [node name="levelselect" type="Node2D" unique_id=815594894]
 script = ExtResource("1_0biws")
 
-[node name="Level1" type="Button" parent="." unique_id=643692820]
-offset_top = 64.0
-offset_right = 192.0
-offset_bottom = 128.0
-text = "Road 1"
-script = ExtResource("1_ijtx8")
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1690536166]
+texture_filter = 1
+offset_left = 79.99999
+offset_top = 160.0
+offset_right = 336.0
+offset_bottom = 224.0
+scale = Vector2(1.7, 1.7)
+pivot_offset = Vector2(128, 32)
+texture_normal = ExtResource("2_ijtx8")
+script = ExtResource("3_0biws")
 metadata/_edit_use_anchors_ = true
+
+[node name="Timer" type="Timer" parent="TextureButton" unique_id=396646299]
+wait_time = 0.001
+
+[node name="exitTimer" type="Timer" parent="TextureButton" unique_id=1282521692]
+wait_time = 0.001
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=966210325]
+texture_filter = 1
+offset_left = 463.99997
+offset_top = 159.99998
+offset_right = 720.0
+offset_bottom = 223.99998
+scale = Vector2(1.7, 1.7)
+pivot_offset = Vector2(128, 32)
+texture_normal = ExtResource("4_0biws")
+script = ExtResource("5_d4k1v")
+metadata/_edit_use_anchors_ = true
+
+[node name="Timer" type="Timer" parent="TextureButton2" unique_id=1773869074]
+wait_time = 0.001
+
+[node name="exitTimer" type="Timer" parent="TextureButton2" unique_id=235526704]
+wait_time = 0.001
+
+[node name="TextureButton3" type="TextureButton" parent="." unique_id=1438410196]
+texture_filter = 1
+offset_left = 849.6
+offset_top = 158.40002
+offset_right = 1105.6001
+offset_bottom = 222.40002
+scale = Vector2(1.7, 1.7)
+pivot_offset = Vector2(128, 32)
+texture_normal = ExtResource("6_ifxm3")
+script = ExtResource("7_c01aa")
+
+[node name="Timer" type="Timer" parent="TextureButton3" unique_id=1526234484]
+wait_time = 0.001
+
+[node name="exitTimer" type="Timer" parent="TextureButton3" unique_id=1770060310]
+wait_time = 0.001
 
 [node name="returnMenu" type="Button" parent="." unique_id=2101878945]
 offset_right = 144.0
@@ -25,48 +71,21 @@ offset_bottom = 40.0
 text = "Return to Menu
 "
 script = ExtResource("2_0biws")
-
-[node name="Level2" type="Button" parent="." unique_id=2037404073]
-offset_left = 240.0
-offset_top = 64.0
-offset_right = 432.0
-offset_bottom = 128.0
-text = "Road 2"
-script = ExtResource("3_d4k1v")
 metadata/_edit_use_anchors_ = true
 
-[node name="Level3" type="Button" parent="." unique_id=1545518726]
-offset_left = 480.0
-offset_top = 64.0
-offset_right = 672.0
-offset_bottom = 128.0
-text = "Road 3"
-script = ExtResource("4_ifxm3")
-metadata/_edit_use_anchors_ = true
-
-[node name="Level4" type="Button" parent="." unique_id=18147211]
-offset_left = 720.0
-offset_top = 64.0
-offset_right = 912.0
-offset_bottom = 128.0
-disabled = true
-text = "Road 4:"
-script = ExtResource("5_c01aa")
-metadata/_edit_use_anchors_ = true
-
-[node name="Level5" type="Button" parent="." unique_id=1558190234]
-offset_left = 960.0
-offset_top = 64.0
-offset_right = 1152.0
-offset_bottom = 128.0
-disabled = true
-text = "Road 5:"
-script = ExtResource("6_xmps8")
-metadata/_edit_use_anchors_ = true
-
-[connection signal="pressed" from="Level1" to="Level1" method="_on_pressed"]
+[connection signal="mouse_entered" from="TextureButton" to="TextureButton" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="TextureButton" to="TextureButton" method="_on_mouse_exited"]
+[connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]
+[connection signal="timeout" from="TextureButton/Timer" to="TextureButton" method="_on_timer_timeout"]
+[connection signal="timeout" from="TextureButton/exitTimer" to="TextureButton" method="_on_exit_timer_timeout"]
+[connection signal="mouse_entered" from="TextureButton2" to="TextureButton2" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="TextureButton2" to="TextureButton2" method="_on_mouse_exited"]
+[connection signal="pressed" from="TextureButton2" to="TextureButton2" method="_on_pressed"]
+[connection signal="timeout" from="TextureButton2/Timer" to="TextureButton2" method="_on_timer_timeout"]
+[connection signal="timeout" from="TextureButton2/exitTimer" to="TextureButton2" method="_on_exit_timer_timeout"]
+[connection signal="mouse_entered" from="TextureButton3" to="TextureButton3" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="TextureButton3" to="TextureButton3" method="_on_mouse_exited"]
+[connection signal="pressed" from="TextureButton3" to="TextureButton3" method="_on_pressed"]
+[connection signal="timeout" from="TextureButton3/Timer" to="TextureButton3" method="_on_timer_timeout"]
+[connection signal="timeout" from="TextureButton3/exitTimer" to="TextureButton3" method="_on_exit_timer_timeout"]
 [connection signal="pressed" from="returnMenu" to="returnMenu" method="_on_pressed"]
-[connection signal="pressed" from="Level2" to="Level2" method="_on_pressed"]
-[connection signal="pressed" from="Level3" to="Level3" method="_on_pressed"]
-[connection signal="pressed" from="Level4" to="Level4" method="_on_pressed"]
-[connection signal="pressed" from="Level5" to="Level5" method="_on_pressed"]

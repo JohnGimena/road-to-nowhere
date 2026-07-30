@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://cb0encbwdvg8o"]
+
+[ext_resource type="Script" uid="uid://ddjrupqhhpxmp" path="res://scripts/player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://dcma1q3476kjy" path="res://prefabs/New Piskel.png" id="2_r66lb"]
+[ext_resource type="Texture2D" uid="uid://dxdo25ug5fi5y" path="res://prefabs/New Piskel (1).png" id="3_1txc5"]
+[ext_resource type="Script" uid="uid://dimcci7bjk5nq" path="res://scripts/fuel.gd" id="3_i3pqv"]
+[ext_resource type="Script" uid="uid://bifa2srcxba8g" path="res://scripts/fuelbar.gd" id="5_ht1c8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_r66lb"]
+radius = 24.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sweqy"]
+size = Vector2(64, 64)
+
+[node name="Player" type="CharacterBody2D" unique_id=595369956]
+script = ExtResource("1_onrkg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2073948414]
+shape = SubResource("CircleShape2D_r66lb")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=894824018]
+
+[node name="CollisionBox" type="CollisionShape2D" parent="Hitbox" unique_id=619725076]
+shape = SubResource("RectangleShape2D_sweqy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=324909716]
+texture_filter = 1
+rotation = 1.5707964
+scale = Vector2(2, 2)
+texture = ExtResource("2_r66lb")
+
+[node name="stalk" type="Sprite2D" parent="." unique_id=1795185027]
+texture_filter = 1
+position = Vector2(-8, 0)
+rotation = 1.5707964
+scale = Vector2(2, 2)
+texture = ExtResource("3_1txc5")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1806856737]
+zoom = Vector2(1.3, 1.3)
+process_callback = 0
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_horizontal_offset = -0.35
+drag_vertical_offset = -0.35
+drag_left_margin = 0.0
+drag_right_margin = 0.0
+
+[node name="WaitTime" type="Timer" parent="." unique_id=101426622]
+wait_time = 3.5
+one_shot = true
+autostart = true
+
+[node name="afterimageTimer" type="Timer" parent="." unique_id=68360311]
+wait_time = 0.05
+
+[node name="Timer" type="Timer" parent="." unique_id=371747006]
+wait_time = 0.05
+
+[node name="slowTimer" type="Timer" parent="." unique_id=501527943]
+wait_time = 0.1
+
+[node name="winEndlag" type="Timer" parent="." unique_id=1459043150]
+wait_time = 0.3
+
+[node name="FuelUI" type="CanvasLayer" parent="." unique_id=675586902]
+
+[node name="Control" type="Control" parent="FuelUI" unique_id=1002439210]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Fuel" type="Label" parent="FuelUI/Control" unique_id=1517244548]
+layout_mode = 0
+offset_right = 85.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 32
+text = "Food Supply: 50"
+script = ExtResource("3_i3pqv")
+
+[node name="fuelbar" type="ProgressBar" parent="FuelUI/Control" unique_id=1884073638]
+layout_mode = 0
+offset_top = 32.0
+offset_right = 4.0
+offset_bottom = 59.0
+value = 100.0
+script = ExtResource("5_ht1c8")
+
+[connection signal="maxfood" from="." to="FuelUI/Control/fuelbar" method="_on_player_maxfood"]
+[connection signal="moved" from="." to="FuelUI/Control/Fuel" method="_on_player_moved"]
+[connection signal="moved" from="." to="FuelUI/Control/fuelbar" method="_on_player_moved"]
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="area_exited" from="Hitbox" to="." method="_on_hitbox_area_exited"]
+[connection signal="timeout" from="WaitTime" to="." method="_on_wait_time_timeout"]
+[connection signal="timeout" from="afterimageTimer" to="." method="_on_afterimage_timer_timeout"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="slowTimer" to="." method="_on_slow_timeout"]
+[connection signal="timeout" from="winEndlag" to="." method="_on_win_endlag_timeout"]
