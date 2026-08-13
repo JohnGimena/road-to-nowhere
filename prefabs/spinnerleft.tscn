@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dx8jggy2lwdgk"]
+
+[ext_resource type="Script" uid="uid://chrialyv1xqsv" path="res://scripts/spinnerleft.gd" id="1_8yfox"]
+[ext_resource type="Texture2D" uid="uid://jbsaitm4xrca" path="res://prefabs/bluewall.png" id="2_g252u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s8bxr"]
+size = Vector2(224, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8yfox"]
+size = Vector2(20, 58)
+
+[node name="spinnerleft" type="StaticBody2D" unique_id=1816250513]
+script = ExtResource("1_8yfox")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=528452456]
+texture_filter = 1
+position = Vector2(-1.1368684e-13, 0)
+rotation = 1.5707964
+scale = Vector2(2, 2)
+texture = ExtResource("2_g252u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1607278031]
+shape = SubResource("RectangleShape2D_s8bxr")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=312632826]
+visible = false
+position = Vector2(104, 16)
+shape = SubResource("RectangleShape2D_8yfox")

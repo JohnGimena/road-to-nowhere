@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b58b7qm6hj1d1"]
 
 [ext_resource type="Script" uid="uid://bcn8dudo3ny5c" path="res://scripts/platform.gd" id="1_xo78u"]
-[ext_resource type="Texture2D" uid="uid://hsx4v72fws3x" path="res://prefabs/newWall.png" id="2_xo78u"]
+[ext_resource type="Texture2D" uid="uid://bj56kh7gy86bg" path="res://prefabs/newWall (1).png" id="2_xo78u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s8bxr"]
 size = Vector2(224, 16)

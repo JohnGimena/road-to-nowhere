@@ -8,6 +8,9 @@
 [ext_resource type="Script" uid="uid://dtc3dwujaj3ad" path="res://scripts/texture_button_2.gd" id="5_d4k1v"]
 [ext_resource type="Texture2D" uid="uid://cfjik28j5tiyw" path="res://prefabs/level3sprite.png" id="6_ifxm3"]
 [ext_resource type="Script" uid="uid://cj1lun0ybtejh" path="res://scripts/texture_button_3.gd" id="7_c01aa"]
+[ext_resource type="Texture2D" uid="uid://bv8smaepauadp" path="res://prefabs/level4sprite.png" id="8_c01aa"]
+[ext_resource type="Script" uid="uid://bgw52oy8nipj1" path="res://scripts/texture_button_4.gd" id="9_3jp7m"]
+[ext_resource type="Texture2D" uid="uid://dm7ybjjrkjrlv" path="res://prefabs/level5sprite.png" id="9_xmps8"]
 
 [node name="levelselect" type="Node2D" unique_id=815594894]
 script = ExtResource("1_0biws")
@@ -65,6 +68,39 @@ wait_time = 0.001
 [node name="exitTimer" type="Timer" parent="TextureButton3" unique_id=1770060310]
 wait_time = 0.001
 
+[node name="TextureButton4" type="TextureButton" parent="." unique_id=1203440639]
+texture_filter = 1
+offset_left = 231.99988
+offset_top = 288.0
+offset_right = 488.0
+offset_bottom = 352.0
+scale = Vector2(1.7, 1.7)
+pivot_offset = Vector2(128, 32)
+texture_normal = ExtResource("8_c01aa")
+script = ExtResource("9_3jp7m")
+
+[node name="Timer" type="Timer" parent="TextureButton4" unique_id=1133404993]
+wait_time = 0.001
+
+[node name="exitTimer" type="Timer" parent="TextureButton4" unique_id=304018649]
+wait_time = 0.001
+
+[node name="TextureButton5" type="TextureButton" parent="." unique_id=192104985]
+texture_filter = 1
+offset_left = 640.00006
+offset_top = 288.0
+offset_right = 896.0002
+offset_bottom = 352.0
+scale = Vector2(1.7, 1.7)
+pivot_offset = Vector2(128, 32)
+texture_normal = ExtResource("9_xmps8")
+
+[node name="Timer" type="Timer" parent="TextureButton5" unique_id=2037602343]
+wait_time = 0.001
+
+[node name="exitTimer" type="Timer" parent="TextureButton5" unique_id=1665025443]
+wait_time = 0.001
+
 [node name="returnMenu" type="Button" parent="." unique_id=2101878945]
 offset_right = 144.0
 offset_bottom = 40.0
@@ -88,4 +124,14 @@ metadata/_edit_use_anchors_ = true
 [connection signal="pressed" from="TextureButton3" to="TextureButton3" method="_on_pressed"]
 [connection signal="timeout" from="TextureButton3/Timer" to="TextureButton3" method="_on_timer_timeout"]
 [connection signal="timeout" from="TextureButton3/exitTimer" to="TextureButton3" method="_on_exit_timer_timeout"]
+[connection signal="mouse_entered" from="TextureButton4" to="TextureButton4" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="TextureButton4" to="TextureButton4" method="_on_mouse_exited"]
+[connection signal="pressed" from="TextureButton4" to="TextureButton4" method="_on_pressed"]
+[connection signal="timeout" from="TextureButton4/Timer" to="TextureButton4" method="_on_timer_timeout"]
+[connection signal="timeout" from="TextureButton4/exitTimer" to="TextureButton4" method="_on_exit_timer_timeout"]
+[connection signal="mouse_entered" from="TextureButton5" to="TextureButton5" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="TextureButton5" to="TextureButton5" method="_on_mouse_exited"]
+[connection signal="pressed" from="TextureButton5" to="TextureButton5" method="_on_pressed"]
+[connection signal="timeout" from="TextureButton5/Timer" to="TextureButton5" method="_on_timer_timeout"]
+[connection signal="timeout" from="TextureButton5/exitTimer" to="TextureButton5" method="_on_exit_timer_timeout"]
 [connection signal="pressed" from="returnMenu" to="returnMenu" method="_on_pressed"]

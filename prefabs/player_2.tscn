@@ -1,18 +1,88 @@
 [gd_scene format=3 uid="uid://jdklck34mmc1"]
 
 [ext_resource type="Script" uid="uid://pgtddui3mpj8" path="res://scripts/player_2.gd" id="1_318j7"]
+[ext_resource type="Texture2D" uid="uid://dhw0pdyeqggy4" path="res://prefabs/speedDown.png" id="2_1x58n"]
+[ext_resource type="Script" uid="uid://ci7gfxdsq8ut0" path="res://scripts/hitbox.gd" id="2_3j1s4"]
 [ext_resource type="Texture2D" uid="uid://dcma1q3476kjy" path="res://prefabs/New Piskel.png" id="2_11gfl"]
-[ext_resource type="Texture2D" uid="uid://dxdo25ug5fi5y" path="res://prefabs/New Piskel (1).png" id="3_318j7"]
 [ext_resource type="Script" uid="uid://betcga1fdkbvs" path="res://scripts/Carhp.gd" id="4_pd6wa"]
 [ext_resource type="Script" uid="uid://c12hu7eq7i24e" path="res://scripts/player1sideR.gd" id="5_mt4d5"]
 [ext_resource type="Texture2D" uid="uid://bqmllvwesr0g5" path="res://prefabs/sparkler.png" id="6_pd6wa"]
 [ext_resource type="Script" uid="uid://d34k5f07bs3m7" path="res://scripts/player1sideL.gd" id="7_pd6wa"]
+[ext_resource type="AudioStream" uid="uid://d3xtt6a0m7ohn" path="res://sounds/Scrape.mp3" id="8_phask"]
+[ext_resource type="AudioStream" uid="uid://dc02vkwle51kw" path="res://sounds/Engine.mp3" id="9_phask"]
+[ext_resource type="AudioStream" uid="uid://0kfwgduy2gie" path="res://sounds/Crash.mp3" id="10_phask"]
+[ext_resource type="AudioStream" uid="uid://b8h7qgh7gqqm0" path="res://sounds/Horn.mp3" id="11_rl1k2"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_r66lb"]
 radius = 24.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sweqy"]
 size = Vector2(64, 64)
+
+[sub_resource type="Gradient" id="Gradient_1x58n"]
+colors = PackedColorArray(0.4509804, 0.44705883, 0.627451, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_3j1s4"]
+gradient = SubResource("Gradient_1x58n")
+
+[sub_resource type="Curve" id="Curve_bc1cw"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_ln52v"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_8kq0h"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveXYZTexture" id="CurveXYZTexture_503vu"]
+curve_x = SubResource("Curve_bc1cw")
+curve_y = SubResource("Curve_ln52v")
+curve_z = SubResource("Curve_8kq0h")
+
+[sub_resource type="Curve" id="Curve_77wo3"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_ua68e"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_ea0wo"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveXYZTexture" id="CurveXYZTexture_phask"]
+curve_x = SubResource("Curve_77wo3")
+curve_y = SubResource("Curve_ua68e")
+curve_z = SubResource("Curve_ea0wo")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ua68e"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(30, 30, 30)
+angle_min = -9.9999895
+angle_max = 10.0000105
+angular_velocity_min = -1.6093254e-05
+angular_velocity_max = -1.6093254e-05
+directional_velocity_min = -1.6093254e-05
+directional_velocity_max = -1.6093254e-05
+directional_velocity_curve = SubResource("CurveXYZTexture_503vu")
+orbit_velocity_min = 9.49949e-08
+orbit_velocity_max = 9.49949e-08
+radial_velocity_min = -2.2351742e-05
+radial_velocity_max = -2.2351742e-05
+gravity = Vector3(0, 98, 0)
+scale_min = 0.29999998
+scale_max = 0.29999998
+scale_curve = SubResource("CurveXYZTexture_phask")
+color_ramp = SubResource("GradientTexture1D_3j1s4")
+hue_variation_min = -2.2351742e-08
+hue_variation_max = -2.2351742e-08
+turbulence_enabled = true
+turbulence_noise_strength = 13.7
 
 [sub_resource type="GDScript" id="GDScript_1x58n"]
 script/source = "extends Label
@@ -121,21 +191,27 @@ metadata/_edit_group_ = true
 shape = SubResource("CircleShape2D_r66lb")
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=894824018]
+script = ExtResource("2_3j1s4")
 
 [node name="CollisionBox" type="CollisionShape2D" parent="Hitbox" unique_id=619725076]
 shape = SubResource("RectangleShape2D_sweqy")
+
+[node name="slowed" type="GPUParticles2D" parent="Hitbox" unique_id=1374583937]
+z_index = 20
+texture_filter = 1
+emitting = false
+texture = ExtResource("2_1x58n")
+process_material = SubResource("ParticleProcessMaterial_ua68e")
+
+[node name="delayTimer" type="Timer" parent="Hitbox" unique_id=983970125]
+wait_time = 0.2
+one_shot = true
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=324909716]
 texture_filter = 1
 position = Vector2(9.536743e-07, 9.536743e-07)
 scale = Vector2(2, 2)
 texture = ExtResource("2_11gfl")
-
-[node name="stalk" type="Sprite2D" parent="." unique_id=1279752838]
-texture_filter = 1
-position = Vector2(0, 8)
-scale = Vector2(2, 2)
-texture = ExtResource("3_318j7")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1806856737]
 offset = Vector2(40, 0)
@@ -218,15 +294,31 @@ draw_order = 0
 trail_lifetime = 3.42
 process_material = SubResource("ParticleProcessMaterial_ltreh")
 
-[node name="SideL" type="Area2D" parent="sideR" unique_id=364579224]
-position = Vector2(-8.000002, 40)
+[node name="Clash" type="AudioStreamPlayer2D" parent="sideR" unique_id=2121791176]
+position = Vector2(-6.993822e-07, 16)
+rotation = 1.5707964
+stream = ExtResource("8_phask")
+
+[node name="Engine" type="AudioStreamPlayer2D" parent="." unique_id=1477550716]
+stream = ExtResource("9_phask")
+parameters/looping = true
+
+[node name="Hit" type="AudioStreamPlayer2D" parent="." unique_id=1827165312]
+stream = ExtResource("10_phask")
+
+[node name="Beep" type="AudioStreamPlayer2D" parent="." unique_id=1650277667]
+stream = ExtResource("11_rl1k2")
+
+[node name="SideL" type="Area2D" parent="." unique_id=364579224]
+position = Vector2(24, 8)
+rotation = -1.5707964
 script = ExtResource("7_pd6wa")
 metadata/_edit_group_ = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="sideR/SideL" unique_id=244205046]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SideL" unique_id=244205046]
 shape = SubResource("RectangleShape2D_3j1s4")
 
-[node name="sparkL" type="GPUParticles2D" parent="sideR/SideL" unique_id=1803903876]
+[node name="sparkL" type="GPUParticles2D" parent="SideL" unique_id=1803903876]
 texture_filter = 1
 rotation = 1.5707964
 emitting = false
@@ -240,12 +332,20 @@ draw_order = 0
 trail_lifetime = 3.42
 process_material = SubResource("ParticleProcessMaterial_8kq0h")
 
+[node name="Clash" type="AudioStreamPlayer2D" parent="SideL" unique_id=390996659]
+position = Vector2(16.000002, -64)
+stream = ExtResource("8_phask")
+
 [connection signal="hit" from="." to="FuelUI/Control/Fuel2" method="_on_player_2_hit"]
 [connection signal="moved" from="." to="FuelUI/Control/Fuel" method="_on_player_2_moved"]
 [connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="area_entered" from="Hitbox" to="Hitbox" method="_on_area_entered"]
 [connection signal="area_exited" from="Hitbox" to="." method="_on_hitbox_area_exited"]
+[connection signal="area_exited" from="Hitbox" to="Hitbox" method="_on_area_exited"]
 [connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]
+[connection signal="body_entered" from="Hitbox" to="Hitbox" method="_on_body_entered"]
 [connection signal="body_exited" from="Hitbox" to="." method="_on_hitbox_body_exited"]
+[connection signal="timeout" from="Hitbox/delayTimer" to="Hitbox" method="_on_delay_timer_timeout"]
 [connection signal="timeout" from="WaitTime" to="." method="_on_wait_time_timeout"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="timeout" from="winEndlag" to="." method="_on_win_endlag_timeout"]
@@ -253,5 +353,5 @@ process_material = SubResource("ParticleProcessMaterial_8kq0h")
 [connection signal="timeout" from="slowTimer" to="." method="_on_slow_timer_timeout"]
 [connection signal="body_entered" from="sideR" to="sideR" method="_on_body_entered"]
 [connection signal="body_exited" from="sideR" to="sideR" method="_on_body_exited"]
-[connection signal="body_entered" from="sideR/SideL" to="sideR/SideL" method="_on_body_entered"]
-[connection signal="body_exited" from="sideR/SideL" to="sideR/SideL" method="_on_body_exited"]
+[connection signal="body_entered" from="SideL" to="SideL" method="_on_body_entered"]
+[connection signal="body_exited" from="SideL" to="SideL" method="_on_body_exited"]
